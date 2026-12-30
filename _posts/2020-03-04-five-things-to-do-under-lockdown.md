@@ -8,6 +8,8 @@ author: Fraser Smith
 tags: [life, coronavirus, covid-19, shanghai, china, lockdown, write52]
 summary: Things to do in Shanghai during the coronavirus outbreak
 snippet: As the situation improves in Shanghai but deteriorates in other countries, some suggestions for those about to experience their own life under lockdown.
+description: 'Five suggestions from Shanghai for anyone about to experience their own life under lockdown.'
+image: /img/garlic.jpg
 ---
 <img src="/img/garlic.jpg" alt="Time to learn to cook some garlic" />
 

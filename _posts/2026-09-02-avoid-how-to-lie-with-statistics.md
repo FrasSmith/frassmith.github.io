@@ -6,6 +6,7 @@ date: 2026-09-02 08:01
 category:
 author: Fraser Smith
 summary: A friend of mine has asked me to investigate why her post about the book "How to Lie with Statistics" has been so much more successful than others.
+description: 'An SEO experiment to find out why one post about the book "How to Lie with Statistics" gets so much more traffic than the rest.'
 ---
 <img src="https://www.effortmark.co.uk/wp-content/uploads/2021/04/logo.png" alt="Effortmark (logo)" />
 

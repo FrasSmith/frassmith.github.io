@@ -7,6 +7,8 @@ category:
 author: Fraser Smith
 tags: [arch, linux, professional, reddit, fan boys, centos, amazon linux, aws, cloud, ArcoLinux]
 summary: I recently saw the comment "Arch is for Pros" on a conversation on one of the Linux sub-reddits and thought it couldn't be further from the truth. Here's why.
+description: 'Is Arch Linux really only for professionals? Why I think the word "pro" is misused when people talk about Linux distros.'
+image: /img/arch.jpg
 ---
 <img src="/img/arch.jpg" alt="Arch Linux Logo" />
 _Recently, I've taken to scanning a selection of subreddits on reddit.com covering my interests in tech, photography etc. Today, on a Linux subreddit I saw the comment that titles this post, "Arch is for Pros". The Arch, in this case is [Arch Linux](https://archlinux.org/), a notoriously tricky to setup Linux distro for those who like to live on the bleeding edge of technology (and Linux YouTubers). However, it got me thinking about the mis-appropriation and mis-use of the term "Pro". Here are my thoughts on the matter._
@@ -22,7 +24,7 @@ I've been working in cloud computing since 2013. I wrote software that ran a dai
 
 For a professional, it's the stuff of nightmares.
 
-I use an Arch distro as my daily driver ([ArcoLinux](https://arcolinux.info)), does that make me un-professional? Perhaps. My laptop is not a mission-critical device. I like to tinker with it, installing things, tweaking things, breaking things. I know that I can completely re-install with a fresh OS and be back up and running in a couple of hours. However, that's not a luxury afforded to the true professional Linux users.
+I use an Arch distro as my daily driver ([ArcoLinux](https://web.archive.org/web/20260822151033/https://www.arcolinux.info/)), does that make me un-professional? Perhaps. My laptop is not a mission-critical device. I like to tinker with it, installing things, tweaking things, breaking things. I know that I can completely re-install with a fresh OS and be back up and running in a couple of hours. However, that's not a luxury afforded to the true professional Linux users.
 
 I'm reminded again of something else my showroom manager back in the HiFi shop used to say: "I'm not an audiophile. Audiophiles like to listen to equipment. I like to listen to music".
 

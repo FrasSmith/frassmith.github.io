@@ -8,6 +8,8 @@ author: Fraser Smith
 tags: [life, coronavirus, covid-19, shanghai, china, lockdown, write52]
 summary: As we reach the end of lockdown, a bit of excitement
 snippet: As the situation improves in Shanghai but deteriorates in other countries, a returnee causes some upheaval at our apartment.
+description: 'As Shanghai reaches the end of lockdown, a returnee causes some upheaval at our apartment.'
+image: /img/empty-road2.jpg
 ---
 <img src="/img/empty-road2.jpg" alt="An empty road in Shanghai" />
 

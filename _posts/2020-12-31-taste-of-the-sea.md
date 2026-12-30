@@ -7,6 +7,8 @@ category:
 author: Fraser Smith
 tags: [whisky, review, memories, nostalgia, taliskerstorm, talisker]
 summary: A short un-review of Talisker Storm Single Malt Whisky from the Isle of Skye on the West coast of Scotland.
+description: 'A short un-review of Talisker Storm Single Malt Whisky from the Isle of Skye on the West coast of Scotland.'
+image: /img/talisker1.jpg
 ---
 <img src="/img/talisker1.jpg" alt="Talisker Bottle Banner" />
 _"An intense Talisker, with a profoundly maritime character, like a warm welcome from a wild Hebridean sea". So says the marketing spiel on the label on each bottle of Talisker Storm Single Malt Scotch Whisky. Colourful language, but do the contents deliver on the rather breathy description? Read on to find out._

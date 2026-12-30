@@ -25,7 +25,9 @@
       (function() {
 
         var postList = document.getElementById('post-list');
-	      var activePost = postList.getElementsByClassName('active')[0];
+	      // The "Posts" heading is always active, so the current post is the last match.
+        var activeItems = postList.getElementsByClassName('active');
+        var activePost = activeItems[activeItems.length - 1];
 
         var post = document.getElementsByClassName('post-content')[0];
 
@@ -73,6 +75,8 @@
 
       })();
     </script>
+
+    {%- include goatcounter.html -%}
 
   </body>
 

@@ -6,6 +6,8 @@ category:
 author: Fraser Smith
 tags: [haiku, poetry, seasons, spring, shanghai, write52]
 summary: A brief interlude
+description: 'A haiku about springtime and tree pollen in Shanghai.'
+image: /img/tree-pollen.jpg
 ---
 <img src="/img/tree-pollen.jpg" alt="Tree pollen" />
 <!--more-->

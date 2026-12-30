@@ -6,6 +6,8 @@ category:
 author: Fraser Smith
 tags: [OneLensChallenge, Canon, EOS-M5, 7Artisans, Manual Lens]
 summary: I have decided to attempt the Single Lens Challenge for the month of November, 2020.
+description: 'A month with a single prime lens: why I chose the 7Artisans 35mm f/1.2 on a Canon EOS M5 for November 2020.'
+image: /img/lens.jpg
 ---
 <img src="/img/lens.jpg" alt="EOS-M5 7Artisans 35mm f1.2" />
 

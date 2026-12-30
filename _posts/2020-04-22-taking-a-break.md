@@ -6,6 +6,8 @@ category:
 author: Fraser Smith
 tags: [writing, write52, tnw, TheNextWeb]
 summary: I've decided to take a break from the grueling schedule (LOL) of write52 posting.
+description: 'Why I''m taking a break from the weekly Write52 schedule, and what being an editor at TNW taught me about writing to order.'
+image: /img/people.jpg
 ---
 <img src="/img/people.jpg" alt="Random people sitting on a bench" />
 

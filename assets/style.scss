@@ -19,8 +19,8 @@ $background-color: #fdfdfd !default;
 $brand-color:      #2a7ae2 !default;
 
 $grey-color:       #828282 !default;
-$grey-color-light: lighten($grey-color, 40%) !default;
-$grey-color-dark:  darken($grey-color, 25%) !default;
+$grey-color-light: #e8e8e8 !default;
+$grey-color-dark:  #424242 !default;
 
 $table-text-align: left !default;
 
@@ -83,7 +83,7 @@ $on-laptop:        1000px !default;
  p, blockquote, pre,
  ul, ol, dl, figure,
  %vertical-rhythm {
-   margin-bottom: $spacing-unit / 2;
+   margin-bottom: $spacing-unit * 0.5;
  }
 
 
@@ -177,7 +177,7 @@ $on-laptop:        1000px !default;
  blockquote {
    color: $grey-color;
    border-left: 4px solid $grey-color-light;
-   padding-left: $spacing-unit / 2;
+   padding-left: $spacing-unit * 0.5;
    @include relative-font-size(1.125);
    letter-spacing: -1px;
    font-style: italic;
@@ -232,8 +232,8 @@ $on-laptop:        1000px !default;
    @include media-query($on-laptop) {
      max-width: -webkit-calc(#{$content-width} - (#{$spacing-unit}));
      max-width:         calc(#{$content-width} - (#{$spacing-unit}));
-     padding-right: $spacing-unit / 2;
-     padding-left: $spacing-unit / 2;
+     padding-right: $spacing-unit * 0.5;
+     padding-left: $spacing-unit * 0.5;
    }
  }
 
@@ -286,21 +286,21 @@ $on-laptop:        1000px !default;
    margin-bottom: $spacing-unit;
    width: 100%;
    text-align: $table-text-align;
-   color: lighten($text-color, 18%);
+   color: #6e6e6e;
    border-collapse: collapse;
    border: 1px solid $grey-color-light;
    tr {
      &:nth-child(even) {
-       background-color: lighten($grey-color-light, 6%);
+       background-color: #f7f7f7;
      }
    }
    th, td {
-     padding: ($spacing-unit / 3) ($spacing-unit / 2);
+     padding: ($spacing-unit * 0.33333333) ($spacing-unit * 0.5);
    }
    th {
-     background-color: lighten($grey-color-light, 3%);
-     border: 1px solid darken($grey-color-light, 4%);
-     border-bottom-color: darken($grey-color-light, 12%);
+     background-color: #f0f0f0;
+     border: 1px solid #dedede;
+     border-bottom-color: #c9c9c9;
    }
    td {
      border: 1px solid $grey-color-light;
@@ -349,7 +349,7 @@ $on-laptop:        1000px !default;
 
   .footer-heading {
     @include relative-font-size(1.125);
-    margin-bottom: $spacing-unit / 2;
+    margin-bottom: $spacing-unit * 0.5;
   }
 
   .contact-list,
@@ -361,14 +361,14 @@ $on-laptop:        1000px !default;
   .footer-col-wrapper {
     @include relative-font-size(0.9375);
     color: $grey-color;
-    margin-left: -$spacing-unit / 2;
+    margin-left: -$spacing-unit * 0.5;
     @extend %clearfix;
   }
 
   .footer-col {
     float: left;
-    margin-bottom: $spacing-unit / 2;
-    padding-left: $spacing-unit / 2;
+    margin-bottom: $spacing-unit * 0.5;
+    padding-left: $spacing-unit * 0.5;
   }
 
   .footer-col-1 {

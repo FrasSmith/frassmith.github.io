@@ -24,13 +24,13 @@ layout: default
           {%- if site.show_excerpts -%}
             {{ post.excerpt }}
           {%- endif -%}
-          {%- if post.image -%}
+          {%- unless post.image == nil or post.excerpt contains '<img' -%}
             <div class="post-image">
               <a href="{{ post.url | relative_url }}">
                 <img src="{{ post.image | absolute_url}}" alt="{{ post.title }}">
               </a>
             </div>
-          {%- endif -%}
+          {%- endunless -%}
         </li>
         {%- endfor -%}
     </ul>

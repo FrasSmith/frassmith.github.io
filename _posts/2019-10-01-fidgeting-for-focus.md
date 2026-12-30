@@ -5,6 +5,7 @@ subtitle: Learning to be more productive from ADD kids.
 author: FrasSmith
 tags: [productivity]
 snippet: an article that was first published in 2010 on edexpat.com. Edexpat is long gone, but thanks to the internet archive, the text of this article was recoverable
+description: 'Why doodling, pacing or fidgeting can help you concentrate, and what we can learn about focus from children with ADD.'
 ---
 
 

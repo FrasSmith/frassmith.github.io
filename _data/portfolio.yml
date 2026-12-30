@@ -1,69 +1,95 @@
 # Photos shown in the "Fifty photographs" post. Images live in img/portfolio/large and img/portfolio/small.
-- title: "People passing"
-  id: people
-  photos:
-    - {file: the-walk.jpg, title: "The walk", details: "May 2008 · Nikon D40", alt: "A man in a suit walks past a huge mural of a child looking upwards.", width: 900, height: 506}
-    - {file: going-fishing.jpg, title: "Going fishing", details: "October 2021 · Canon EOS M5", alt: "A man with a fishing rod walks along a concrete wall in front of open water.", width: 900, height: 506}
-    - {file: shadow-and-stranger.jpg, title: "Shadow and stranger", details: "October 2024 · Ricoh GR IIIx", alt: "A hooded figure walks past a stone wall beside the shadow of a street lamp.", width: 900, height: 900}
-    - {file: two-shadows.jpg, title: "Two shadows", details: "March 2024 · Film scan", alt: "Two backlit people with bags walk towards the camera, casting long shadows.", width: 899, height: 900}
-    - {file: departures.jpg, title: "Departures", details: "Doha airport · July 2024 · Xiaomi phone", alt: "A man in silhouette strides across a polished airport floor.", width: 900, height: 506}
-    - {file: upstairs-downstairs.jpg, title: "Upstairs, downstairs", details: "September 2021 · Canon EOS M5", alt: "A man sits alone by a restaurant table above a floor of shoppers.", width: 720, height: 900}
-    - {file: four-on-a-bench.jpg, title: "Four on a bench", details: "April 2024 · Film scan", alt: "Four people seen from behind on a riverside bench.", width: 899, height: 900}
-    - {file: riverside-saxophone.jpg, title: "Riverside saxophone", details: "March 2024", alt: "A saxophonist plays by the water beside a large willow trunk.", width: 900, height: 900}
-    - {file: the-empty-ballroom.jpg, title: "The empty ballroom", details: "Near Buckingham · July 2023 · Xiaomi phone", alt: "A silhouetted woman crosses a grand room beneath a chandelier.", width: 675, height: 900}
-    - {file: watching-the-carousel.jpg, title: "Watching the carousel", details: "November 2024 · Ricoh GR IIIx", alt: "Four people in silhouette watch a brightly lit spinning carousel.", width: 720, height: 900}
-- title: "Faces and stages"
-  id: faces
-  photos:
-    - {file: through-the-glass.jpg, title: "Through the glass", details: "Shanghai · October 2020 · iPhone X", alt: "A face seen through a square glass held up by two hands.", width: 900, height: 900}
-    - {file: turning-away.jpg, title: "Turning away", details: "Shanghai · December 2019 · iPhone X", alt: "A person’s head blurred by movement above a white jumper.", width: 900, height: 900}
-    - {file: half-in-shadow.jpg, title: "Half in shadow", details: "Shanghai · May 2023 · Xiaomi phone", alt: "A high-contrast close-up of a face with one eye lit.", width: 675, height: 900}
-    - {file: window-light.jpg, title: "Window light", details: "September 2024 · Ricoh GR IIIx", alt: "An older man in glasses looks towards the light.", width: 720, height: 900}
-    - {file: looking-up.jpg, title: "Looking up", details: "December 2026 · Fujifilm X-T30 III", alt: "A person with long dark hair looks upwards out of darkness.", width: 900, height: 600}
-    - {file: bass-in-black-and-white.jpg, title: "Bass, in black and white", details: "May 2026 · Fujifilm X-T30 III", alt: "A bass player under a bright spotlight, looking into the camera.", width: 900, height: 900}
-    - {file: violet-haze.jpg, title: "Violet haze", details: "May 2026 · Fujifilm X-T30 III", alt: "A singer in sunglasses in front of pink and violet stage light.", width: 898, height: 900}
-- title: "Lines and structures"
-  id: structures
-  photos:
-    - {file: beneath-lupu-bridge.jpg, title: "Beneath Lupu Bridge", details: "Shanghai · December 2020 · Canon EOS M5", alt: "The underside of a bridge narrows across misty water.", width: 900, height: 506}
-    - {file: crossings.jpg, title: "Crossings", details: "August 2020 · Canon EOS M5", alt: "Bold zebra crossing stripes meeting at an angle.", width: 900, height: 506}
-    - {file: woven-corridor.jpg, title: "Woven corridor", details: "West of Shanghai · February 2023 · Xiaomi phone", alt: "A long corridor between glowing woven screens.", width: 675, height: 900}
-    - {file: the-lift-lobby.jpg, title: "The lift lobby", details: "Shanghai · December 2017 · Hipstamatic", alt: "Three silhouetted people at the end of a tall, glowing lobby.", width: 900, height: 900}
-    - {file: starlit-ceiling.jpg, title: "Starlit ceiling", details: "November 2023 · Canon EOS M6", alt: "A curved ceiling of fine ribs and small lights around a round opening.", width: 900, height: 600}
-    - {file: stone-forest.jpg, title: "Stone forest", details: "Milan Cathedral · July 2024", alt: "Tall carved cathedral columns in black and white.", width: 600, height: 900}
-    - {file: mast-cable-aeroplane.jpg, title: "Mast, cable, aeroplane", details: "October 2024 · Ricoh GR IIIx", alt: "An aeroplane passes between the cables of a tall mast.", width: 900, height: 900}
-    - {file: after-closing.jpg, title: "After closing", details: "The O2, London · October 2024 · Nothing Phone (2a) Plus", alt: "An empty, brightly lit staircase curves beside an escalator.", width: 678, height: 900}
-    - {file: the-balcony.jpg, title: "The balcony", details: "October 2024 · Ricoh GR IIIx", alt: "People stand on a curved glass balcony under heavy cloud.", width: 900, height: 900}
-    - {file: melted-city.jpg, title: "Melted city", details: "September 2024 · Ricoh GR IIIx", alt: "Orange buildings and buses distorted in a mirrored façade.", width: 900, height: 900}
-    - {file: sunset-through-the-lattice.jpg, title: "Sunset through the lattice", details: "Doha · February 2024 · Xiaomi phone", alt: "A geometric metal screen silhouetted against a sunset.", width: 675, height: 900}
-    - {file: the-stool.jpg, title: "The stool", details: "September 2021 · Canon EOS M5", alt: "A stool stands in a patch of sunlight behind a curved window.", width: 900, height: 720}
-- title: "Land, water and sky"
-  id: land
-  photos:
-    - {file: still-water.jpg, title: "Still water", details: "June 2022 · Canon EOS M5", alt: "A small moored boat on calm water reflecting clouds.", width: 900, height: 506}
-    - {file: fog-on-the-water.jpg, title: "Fog on the water", details: "Leighton Buzzard · December 2023 · Xiaomi phone", alt: "Bare stems reflected in misty water between dark banks.", width: 600, height: 900}
-    - {file: tracks.jpg, title: "Tracks", details: "Qatar · February 2024 · Canon EOS M6", alt: "Tyre tracks sweep across a desert towards a distant vehicle.", width: 900, height: 332}
-    - {file: above-the-clouds.jpg, title: "Above the clouds", details: "December 2023 · Xiaomi phone", alt: "Stars in a deep blue sky above glowing clouds.", width: 600, height: 900}
-    - {file: storm-over-the-towers.jpg, title: "Storm over the towers", details: "Shanghai · July 2024 · Xiaomi phone", alt: "Lightning in a purple sky above lit apartment blocks.", width: 900, height: 900}
-    - {file: red-aurora.jpg, title: "Red aurora", details: "October 2024 · Ricoh GR IIIx", alt: "A red and green aurora above dark rooftops.", width: 900, height: 600}
-    - {file: off-the-edge.jpg, title: "Off the edge", details: "The Alps · July 2024", alt: "A paraglider in a deep blue sky beside a mountain cliff.", width: 900, height: 900}
-    - {file: the-green-boat.jpg, title: "The green boat", details: "July 2024", alt: "A pale green rowing boat on sparkling turquoise water.", width: 900, height: 900}
-    - {file: floating-circles.jpg, title: "Floating circles", details: "March 2024", alt: "Clusters of round planters spaced across calm lilac water.", width: 900, height: 900}
-- title: "Animals"
-  id: animals
-  photos:
-    - {file: blinds.jpg, title: "Blinds", details: "Shanghai · December 2023 · Xiaomi phone", alt: "A white cat lies in striped sunlight from window blinds.", width: 722, height: 900}
-    - {file: fast-asleep.jpg, title: "Fast asleep", details: "Shanghai · January 2024 · Xiaomi phone", alt: "A white cat sleeps draped between two dark chairs.", width: 900, height: 900}
-    - {file: periscope.jpg, title: "Periscope", details: "Shanghai · April 2024 · Xiaomi phone", alt: "The top of a white cat’s head reflected in a tabletop.", width: 900, height: 675}
-    - {file: two-herons.jpg, title: "Two herons", details: "West London · July 2023 · Xiaomi phone", alt: "A heron stands on a rock above its own reflection.", width: 675, height: 900}
-    - {file: passenger.jpg, title: "Passenger", details: "October 2024 · Ricoh GR IIIx", alt: "A small white dog looks out of an opening in a dark canvas cover.", width: 900, height: 900}
-    - {file: swan-sleeping.jpg, title: "Swan, sleeping", details: "May 2026 · Fujifilm X-T30 III", alt: "A close view of a swan’s head resting on its back.", width: 900, height: 900}
-- title: "Small things"
-  id: details
-  photos:
-    - {file: red-hydrants.jpg, title: "Red hydrants", details: "April 2024 · Film scan", alt: "A red fire hydrant multiplied by polished metal panels.", width: 900, height: 900}
-    - {file: coloured-light.jpg, title: "Coloured light", details: "July 2024", alt: "Stained-glass colours fall on a stone church floor.", width: 600, height: 900}
-    - {file: frozen-web.jpg, title: "Frozen web", details: "January 2025 · Panasonic FZ82D", alt: "Frost crystals along the threads of a spider’s web.", width: 900, height: 719}
-    - {file: waiting-to-charge.jpg, title: "Waiting to charge", details: "March 2026 · Nothing Phone (2a) Plus", alt: "Two vehicle chargers stand in an empty, foggy car park.", width: 900, height: 507}
-    - {file: propeller.jpg, title: "Propeller", details: "August 2026 · Fujifilm X-T30 III", alt: "A polished wooden propeller in front of a radial engine.", width: 900, height: 600}
-    - {file: the-rider.jpg, title: "The rider", details: "September 2026 · Nothing Phone (2a) Plus", alt: "A Spider-Man figure sits on a model horse.", width: 900, height: 900}
+# "hero" is the big opening photo. Each "- row:" is one line of the gallery (one to three photos).
+hero: {file: the-walk.jpg, title: "The walk", details: "May 2008 · Nikon D40", alt: "A man in a suit walks past a huge mural of a child looking upwards.", width: 900, height: 506}
+groups:
+  - title: "People passing"
+    id: people
+    rows:
+      - row:
+          - {file: going-fishing.jpg, title: "Going fishing", details: "October 2021 · Canon EOS M5", alt: "A man with a fishing rod walks along a concrete wall in front of open water.", width: 900, height: 506}
+          - {file: shadow-and-stranger.jpg, title: "Shadow and stranger", details: "October 2024 · Ricoh GR IIIx", alt: "A hooded figure walks past a stone wall beside the shadow of a street lamp.", width: 900, height: 900}
+      - row:
+          - {file: two-shadows.jpg, title: "Two shadows", details: "March 2024 · Film scan", alt: "Two backlit people with bags walk towards the camera, casting long shadows.", width: 899, height: 900}
+          - {file: departures.jpg, title: "Departures", details: "Doha airport · July 2024 · Xiaomi phone", alt: "A man in silhouette strides across a polished airport floor.", width: 900, height: 506}
+      - row:
+          - {file: upstairs-downstairs.jpg, title: "Upstairs, downstairs", details: "September 2021 · Canon EOS M5", alt: "A man sits alone by a restaurant table above a floor of shoppers.", width: 720, height: 900}
+          - {file: four-on-a-bench.jpg, title: "Four on a bench", details: "April 2024 · Film scan", alt: "Four people seen from behind on a riverside bench.", width: 899, height: 900}
+      - row:
+          - {file: riverside-saxophone.jpg, title: "Riverside saxophone", details: "March 2024", alt: "A saxophonist plays by the water beside a large willow trunk.", width: 900, height: 900}
+          - {file: the-empty-ballroom.jpg, title: "The empty ballroom", details: "Near Buckingham · July 2023 · Xiaomi phone", alt: "A silhouetted woman crosses a grand room beneath a chandelier.", width: 675, height: 900}
+          - {file: watching-the-carousel.jpg, title: "Watching the carousel", details: "November 2024 · Ricoh GR IIIx", alt: "Four people in silhouette watch a brightly lit spinning carousel.", width: 720, height: 900}
+  - title: "Faces and stages"
+    id: faces
+    rows:
+      - row:
+          - {file: through-the-glass.jpg, title: "Through the glass", details: "Shanghai · October 2020 · iPhone X", alt: "A face seen through a square glass held up by two hands.", width: 900, height: 900}
+          - {file: turning-away.jpg, title: "Turning away", details: "Shanghai · December 2019 · iPhone X", alt: "A person’s head blurred by movement above a white jumper.", width: 900, height: 900}
+          - {file: half-in-shadow.jpg, title: "Half in shadow", details: "Shanghai · May 2023 · Xiaomi phone", alt: "A high-contrast close-up of a face with one eye lit.", width: 675, height: 900}
+      - row:
+          - {file: window-light.jpg, title: "Window light", details: "September 2024 · Ricoh GR IIIx", alt: "An older man in glasses looks towards the light.", width: 720, height: 900}
+          - {file: looking-up.jpg, title: "Looking up", details: "December 2026 · Fujifilm X-T30 III", alt: "A person with long dark hair looks upwards out of darkness.", width: 900, height: 600}
+      - row:
+          - {file: bass-in-black-and-white.jpg, title: "Bass, in black and white", details: "May 2026 · Fujifilm X-T30 III", alt: "A bass player under a bright spotlight, looking into the camera.", width: 900, height: 900}
+          - {file: violet-haze.jpg, title: "Violet haze", details: "May 2026 · Fujifilm X-T30 III", alt: "A singer in sunglasses in front of pink and violet stage light.", width: 898, height: 900}
+  - title: "Lines and structures"
+    id: structures
+    rows:
+      - row:
+          - {file: beneath-lupu-bridge.jpg, title: "Beneath Lupu Bridge", details: "Shanghai · December 2020 · Canon EOS M5", alt: "The underside of a bridge narrows across misty water.", width: 900, height: 506}
+      - row:
+          - {file: crossings.jpg, title: "Crossings", details: "August 2020 · Canon EOS M5", alt: "Bold zebra crossing stripes meeting at an angle.", width: 900, height: 506}
+          - {file: woven-corridor.jpg, title: "Woven corridor", details: "West of Shanghai · February 2023 · Xiaomi phone", alt: "A long corridor between glowing woven screens.", width: 675, height: 900}
+      - row:
+          - {file: the-lift-lobby.jpg, title: "The lift lobby", details: "Shanghai · December 2017 · Hipstamatic", alt: "Three silhouetted people at the end of a tall, glowing lobby.", width: 900, height: 900}
+          - {file: starlit-ceiling.jpg, title: "Starlit ceiling", details: "November 2023 · Canon EOS M6", alt: "A curved ceiling of fine ribs and small lights around a round opening.", width: 900, height: 600}
+      - row:
+          - {file: stone-forest.jpg, title: "Stone forest", details: "Milan Cathedral · July 2024", alt: "Tall carved cathedral columns in black and white.", width: 600, height: 900}
+          - {file: mast-cable-aeroplane.jpg, title: "Mast, cable, aeroplane", details: "October 2024 · Ricoh GR IIIx", alt: "An aeroplane passes between the cables of a tall mast.", width: 900, height: 900}
+          - {file: after-closing.jpg, title: "After closing", details: "The O2, London · October 2024 · Nothing Phone (2a) Plus", alt: "An empty, brightly lit staircase curves beside an escalator.", width: 678, height: 900}
+      - row:
+          - {file: the-balcony.jpg, title: "The balcony", details: "October 2024 · Ricoh GR IIIx", alt: "People stand on a curved glass balcony under heavy cloud.", width: 900, height: 900}
+          - {file: melted-city.jpg, title: "Melted city", details: "September 2024 · Ricoh GR IIIx", alt: "Orange buildings and buses distorted in a mirrored façade.", width: 900, height: 900}
+      - row:
+          - {file: sunset-through-the-lattice.jpg, title: "Sunset through the lattice", details: "Doha · February 2024 · Xiaomi phone", alt: "A geometric metal screen silhouetted against a sunset.", width: 675, height: 900}
+          - {file: the-stool.jpg, title: "The stool", details: "September 2021 · Canon EOS M5", alt: "A stool stands in a patch of sunlight behind a curved window.", width: 900, height: 720}
+  - title: "Land, water and sky"
+    id: land
+    rows:
+      - row:
+          - {file: still-water.jpg, title: "Still water", details: "June 2022 · Canon EOS M5", alt: "A small moored boat on calm water reflecting clouds.", width: 900, height: 506}
+          - {file: fog-on-the-water.jpg, title: "Fog on the water", details: "Leighton Buzzard · December 2023 · Xiaomi phone", alt: "Bare stems reflected in misty water between dark banks.", width: 600, height: 900}
+      - row:
+          - {file: tracks.jpg, title: "Tracks", details: "Qatar · February 2024 · Canon EOS M6", alt: "Tyre tracks sweep across a desert towards a distant vehicle.", width: 900, height: 332}
+      - row:
+          - {file: above-the-clouds.jpg, title: "Above the clouds", details: "December 2023 · Xiaomi phone", alt: "Stars in a deep blue sky above glowing clouds.", width: 600, height: 900}
+          - {file: storm-over-the-towers.jpg, title: "Storm over the towers", details: "Shanghai · July 2024 · Xiaomi phone", alt: "Lightning in a purple sky above lit apartment blocks.", width: 900, height: 900}
+      - row:
+          - {file: red-aurora.jpg, title: "Red aurora", details: "October 2024 · Ricoh GR IIIx", alt: "A red and green aurora above dark rooftops.", width: 900, height: 600}
+          - {file: off-the-edge.jpg, title: "Off the edge", details: "The Alps · July 2024", alt: "A paraglider in a deep blue sky beside a mountain cliff.", width: 900, height: 900}
+      - row:
+          - {file: the-green-boat.jpg, title: "The green boat", details: "July 2024", alt: "A pale green rowing boat on sparkling turquoise water.", width: 900, height: 900}
+          - {file: floating-circles.jpg, title: "Floating circles", details: "March 2024", alt: "Clusters of round planters spaced across calm lilac water.", width: 900, height: 900}
+  - title: "Animals"
+    id: animals
+    rows:
+      - row:
+          - {file: blinds.jpg, title: "Blinds", details: "Shanghai · December 2023 · Xiaomi phone", alt: "A white cat lies in striped sunlight from window blinds.", width: 722, height: 900}
+          - {file: fast-asleep.jpg, title: "Fast asleep", details: "Shanghai · January 2024 · Xiaomi phone", alt: "A white cat sleeps draped between two dark chairs.", width: 900, height: 900}
+      - row:
+          - {file: periscope.jpg, title: "Periscope", details: "Shanghai · April 2024 · Xiaomi phone", alt: "The top of a white cat’s head reflected in a tabletop.", width: 900, height: 675}
+          - {file: two-herons.jpg, title: "Two herons", details: "West London · July 2023 · Xiaomi phone", alt: "A heron stands on a rock above its own reflection.", width: 675, height: 900}
+      - row:
+          - {file: passenger.jpg, title: "Passenger", details: "October 2024 · Ricoh GR IIIx", alt: "A small white dog looks out of an opening in a dark canvas cover.", width: 900, height: 900}
+          - {file: swan-sleeping.jpg, title: "Swan, sleeping", details: "May 2026 · Fujifilm X-T30 III", alt: "A close view of a swan’s head resting on its back.", width: 900, height: 900}
+  - title: "Small things"
+    id: details
+    rows:
+      - row:
+          - {file: red-hydrants.jpg, title: "Red hydrants", details: "April 2024 · Film scan", alt: "A red fire hydrant multiplied by polished metal panels.", width: 900, height: 900}
+          - {file: coloured-light.jpg, title: "Coloured light", details: "July 2024", alt: "Stained-glass colours fall on a stone church floor.", width: 600, height: 900}
+      - row:
+          - {file: frozen-web.jpg, title: "Frozen web", details: "January 2025 · Panasonic FZ82D", alt: "Frost crystals along the threads of a spider’s web.", width: 900, height: 719}
+          - {file: waiting-to-charge.jpg, title: "Waiting to charge", details: "March 2026 · Nothing Phone (2a) Plus", alt: "Two vehicle chargers stand in an empty, foggy car park.", width: 900, height: 507}
+      - row:
+          - {file: propeller.jpg, title: "Propeller", details: "August 2026 · Fujifilm X-T30 III", alt: "A polished wooden propeller in front of a radial engine.", width: 900, height: 600}
+          - {file: the-rider.jpg, title: "The rider", details: "September 2026 · Nothing Phone (2a) Plus", alt: "A Spider-Man figure sits on a model horse.", width: 900, height: 900}

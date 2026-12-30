@@ -202,6 +202,7 @@ images:
  - wallpaper0132.jpg
  - wallpaper0133.jpg
  - wallpaper0134.jpg
+description: 'Free desktop wallpapers from my own photographs, open sourced on GitHub.'
 ---
 The thumbnails below link directly to higher resolution versions of the images. To download an individual file click on its thumbnail to open a full-size version in a new tab and then right-click to save the file.
 

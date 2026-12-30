@@ -8,6 +8,8 @@ author: Fraser Smith
 tags: [life, coronavirus, shanghai, china, lockdown, write52]
 summary: An update on life in Shanghai during the coronavirus outbreak
 snippet: Living in Shanghai during the current coronavirus outbreak, I am often asked by overseas friends, how we are doing. The short form answer to that is, We are fine. But here's a longer update on the situation to date from the perspective of an expat in Shanghai.
+description: 'An update on life in Shanghai during the coronavirus outbreak, February 2020.'
+image: /img/masked.jpg
 ---
 <img src="/img/masked.jpg" alt="Author in Mask" style="width: 250px;" />
 

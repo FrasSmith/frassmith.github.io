@@ -8,10 +8,12 @@ author: Fraser Smith
 tags: [life, coronavirus, covid-19, shanghai, china, lockdown, write52]
 summary: More updates on life in Shanghai during the coronavirus outbreak
 snippet: It has been a week of reflection, a week of getting enough sleep, a week of boredom and, sadly, a week marred by tragedy. It's also been the week in which I completed my 57th orbit of the sun so yay for me.
+description: 'A week of reflection, boredom and tragedy: a second update on life in Shanghai during the coronavirus outbreak.'
+image: /img/skyway.jpg
 ---
 <img src="/img/skyway.jpg" alt="Looking up at Skyway Hotel" style="width: 250px;" />
 
-When I wrote the original [Life Under Lockdown](https://tramfishers.com/2020/02/06/life-under-lockdown/) post a week ago, I didn't plan on making it a series, but here we are, one week later and I'm writing an update.
+When I wrote the original [Life Under Lockdown](/2020/02/06/life-under-lockdown) post a week ago, I didn't plan on making it a series, but here we are, one week later and I'm writing an update.
 
 It's been a week of reflection, a week of getting enough sleep, a week of boredom and, sadly, a week marred by tragedy. It's also been the week in which I completed my 57th orbit of the sun so yay for me.
 <!--more-->

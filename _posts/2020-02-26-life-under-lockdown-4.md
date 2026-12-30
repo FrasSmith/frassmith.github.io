@@ -8,6 +8,8 @@ author: Fraser Smith
 tags: [life, coronavirus, covid-19, shanghai, china, lockdown, write52]
 summary: Possibly final update on life in Shanghai during the coronavirus outbreak
 snippet: There are positive signs in Shanghai as the government allows people from out of town to return to the city to get back to work.
+description: 'Positive signs in Shanghai as people from out of town are allowed to return to the city to get back to work.'
+image: /img/train.jpg
 ---
 <img src="/img/train.jpg" alt="A Childrens Train Ride under wraps" />
 

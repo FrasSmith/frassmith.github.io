@@ -8,6 +8,8 @@ author: FrasSmith
 tags: [instagram, photography, howto, tips, chrome]
 summary: A simple way to upload to instagram from computers
 snippet: One of the biggest frustrations for photographers when using Instagram is its mobile only ethos. For any photographer, uploading images to Instagram can be a chore
+description: 'A simple way to upload photos to Instagram from a desktop computer.'
+image: /assets/instamenu.jpg
 ---
 One of the biggest frustrations for photographers when using Instagram is its mobile only ethos. For any photographer, uploading images to Instagram can be a chore as a typical workflow would be to transfer files from camera to computer, process files, export to jpeg and then, find some way to transfer the jpeg files onto a phone to upload to Instagram. It's almost as if Instagram doesn't really want serious photographers on its platform.
 <!--more-->

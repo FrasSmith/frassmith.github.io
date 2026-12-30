@@ -1,6 +1,7 @@
 title: glenelg.io
 author: Fraser Smith
 subtitle: Words and Images and Stuff
+tagline: Words and Images and Stuff
 
 url: "https://glenelg.io"
 baseurl: ""
@@ -46,7 +47,8 @@ mastodon:
  - username: frassmith
    instance: floss.social
 
-google_analytics: UA-104076338-1
+# Visitor stats: the code in https://<code>.goatcounter.com
+goatcounter: glenelg
 
 show_excerpts: true # set to true to show excerpts on the homepage
 

@@ -7,21 +7,25 @@ author: Fraser Smith
 tags: [photography, portfolio]
 image: /img/portfolio/small/the-walk.jpg
 summary: A selection of fifty photographs taken between 2008 and 2026.
+description: 'A selection of fifty photographs taken between 2008 and 2026.'
 ---
 <p><em>A selection of fifty photographs taken between 2008 and 2026.</em></p>
 <!--more-->
 <style>
-.portfolio h2{margin:0 0 16px}
-.portfolio section{padding-top:36px}
-.portfolio-nav{display:flex;flex-wrap:wrap;gap:4px 20px}
-.portfolio-nav a{line-height:32px}
-.portfolio-grid{display:flex;flex-wrap:wrap;gap:28px 16px}
-.portfolio-grid::after{content:"";flex:10 0 0}
-.portfolio figure{flex:var(--r) 1 calc(var(--r)*250px);min-width:0;margin:0}
+.page-content .wrapper{max-width:1400px}
+.portfolio-nav{position:sticky;top:0;z-index:2;display:flex;gap:24px;overflow-x:auto;margin-bottom:24px;background:#fdfdfd;border-bottom:1px solid #dcdcdc}
+.portfolio-nav a{flex:none;line-height:48px}
+.portfolio figure{min-width:0;margin:0}
 .portfolio figure a{display:block;cursor:zoom-in}
 .portfolio figure img{display:block;width:100%;height:auto}
-.portfolio figcaption{padding-top:8px;font-size:16px;line-height:1.35}
-.portfolio figcaption small{display:block;font-size:13.5px;color:#666}
+.portfolio .hero img{max-height:78vh;object-fit:cover}
+.portfolio section{padding-top:clamp(36px,5vw,72px)}
+.portfolio section h2{margin:0 0 24px;scroll-margin-top:64px}
+.portfolio-row{display:flex;gap:clamp(16px,2vw,28px);margin-bottom:clamp(36px,4vw,56px)}
+.portfolio-row figure{flex:var(--r) 1 0}
+.portfolio-row figure:only-child{max-width:min(100%,calc(82vh*var(--r)))}
+.portfolio figcaption{padding-top:12px;font-size:18px;line-height:1.3}
+.portfolio figcaption small{display:block;margin-top:4px;font-size:13.5px;color:#666}
 .viewer{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#0c0c0c;color:#f1f1f1}
 .viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 .viewer img{width:100%;height:100%;object-fit:contain;padding:16px;box-sizing:border-box}
@@ -30,26 +34,27 @@ summary: A selection of fifty photographs taken between 2008 and 2026.
 .viewer-bar small{display:block;color:#b5b5b5}
 .viewer button{font:inherit;color:inherit;background:#2a2a2a;border:0;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
 .viewer button:hover{background:#404040}
-@media(max-width:600px){.portfolio figure{flex:1 1 100%}}
+@media(max-width:720px){.portfolio-row{flex-direction:column;gap:36px}.portfolio-row figure{flex:none;width:100%}}
 </style>
 
 <div class="portfolio">
-  <nav class="portfolio-nav" aria-label="Portfolio categories">
-    {%- for group in site.data.portfolio %}
+  <nav class="portfolio-nav" aria-label="Photo categories">
+    {%- for group in site.data.portfolio.groups %}
     <a href="#{{ group.id }}">{{ group.title }}</a>
     {%- endfor %}
   </nav>
-  {% for group in site.data.portfolio %}
+  {% include portfolio-photo.html photo=site.data.portfolio.hero hero=true wide=true %}
+  {% for group in site.data.portfolio.groups %}
   <section>
     <h2 id="{{ group.id }}">{{ group.title }}</h2>
-    <div class="portfolio-grid">
-      {%- for photo in group.photos %}
-      <figure style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 4 }}">
-        <a href="{{ '/img/portfolio/large/' | append: photo.file | relative_url }}"><img src="{{ '/img/portfolio/small/' | append: photo.file | relative_url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>
-        <figcaption><strong>{{ photo.title | escape }}</strong><small>{{ photo.details | escape }}</small></figcaption>
-      </figure>
+    {%- for line in group.rows %}
+    {%- assign wide = false %}{% if line.row.size == 1 %}{% assign wide = true %}{% endif %}
+    <div class="portfolio-row">
+      {%- for photo in line.row %}
+      {% include portfolio-photo.html photo=photo hero=false wide=wide %}
       {%- endfor %}
     </div>
+    {%- endfor %}
   </section>
   {% endfor %}
 </div>

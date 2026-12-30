@@ -7,9 +7,9 @@ category:
 author: Fraser Smith
 tags: [cameras, photography, gas, autobiographical, Olympus C2500L, Olympus, Seattle, Washington, Terragen, software]
 summary: A series of autobiographical posts tied to cameras that I've owned
-image:
-  feature: /img/terragen.jpg
 snippet: Fifth of a series of posts dedicated to the many cameras that I have owned over the years. While some posts may focus on my thoughts about the camera itself, for others, I hope to dig up some remote memories
+description: 'How Terragen, a landscape rendering program by a York University student, got me back into photography in the late nineties.'
+image: /img/terragen2.jpg
 ---
 <img src="/img/terragen2.jpg" alt="Landscape with Terragen" />
 
@@ -28,7 +28,7 @@ I realized that my problem was that I was trying to create works that were reali
 
 In 1998, I bought one of the first digital cameras on the market. A Fujifilm DX-7. This was an expensive plastic thing that shot at 640x480 VGA resolution. I have no surviving photos from this camera and my only memory of it is when it seized up from the cold on the summit of Mount Washington in New Hampshire. However, I had the digital bug and soon replaced it with an [Olympus C2500L](https://www.dpreview.com/reviews/olympusc2500l/) a much better machine with a massive 2.5-megapixel sensor and a zoom lens.
 
-In 2000, my company wanted to send me to Hong Kong. However, before I could go to Hong Kong, I would have to visit the head office in Boston for some training first. I wasn't so keen on the idea of flying from London to Boston on a Tuesday, returning to London on Friday and then leaving for Hong Kong on Sunday. So, I suggested that on Friday, I fly to Seattle instead and then onwards to Hong Kong on the following Monday. The company agreed. This would give me a weekend in Washington and a chance to meet up with Terragen friends Tim and Angela O'Donoghue. The first [Terragen Intercontinental Conference](http://timster.net/angela//mt-st-helens/index.htm) was born. It was great to discover that Tim also had a C2500L (He reminded me to mention that yesterday).
+In 2000, my company wanted to send me to Hong Kong. However, before I could go to Hong Kong, I would have to visit the head office in Boston for some training first. I wasn't so keen on the idea of flying from London to Boston on a Tuesday, returning to London on Friday and then leaving for Hong Kong on Sunday. So, I suggested that on Friday, I fly to Seattle instead and then onwards to Hong Kong on the following Monday. The company agreed. This would give me a weekend in Washington and a chance to meet up with Terragen friends Tim and Angela O'Donoghue. The first [Terragen Intercontinental Conference](https://web.archive.org/web/20210508161435/https://timster.net/angela/mt-st-helens/index.htm) was born. It was great to discover that Tim also had a C2500L (He reminded me to mention that yesterday).
 
 The visit was a success, we went to Mount St. Helens, its landscape still showing signs of devastation twenty years after the eruption. On the second day, Tim and I headed north into the Cascades to photograph the awesome Mount Shuksan and to experience the surreal novelty (for me) of fifteen-foot deep snow-drifts, on a hot sunny July day.
 

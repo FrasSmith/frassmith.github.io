@@ -1,0 +1,5 @@
+{%- assign photo = include.photo -%}
+<figure{% if include.hero %} class="hero"{% endif %} style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 4 }}">
+  <a href="{{ '/img/portfolio/large/' | append: photo.file | relative_url }}"><img src="{{ '/img/portfolio/small/' | append: photo.file | relative_url }}" srcset="{{ '/img/portfolio/small/' | append: photo.file | relative_url }} {{ photo.width }}w, {{ '/img/portfolio/large/' | append: photo.file | relative_url }} {{ photo.width | times: 2 }}w" sizes="{% if include.wide %}100vw{% else %}(max-width: 720px) 100vw, 50vw{% endif %}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}"{% unless include.hero %} loading="lazy"{% endunless %}></a>
+  <figcaption><strong>{{ photo.title | escape }}</strong><small>{{ photo.details | escape }}</small></figcaption>
+</figure>

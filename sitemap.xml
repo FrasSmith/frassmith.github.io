@@ -1,24 +1,19 @@
 ---
 layout: none
-date: 2019-10-16 10:07
 ---
-<?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns='https://www.sitemaps.org/schemas/sitemap/0.9'>
-
-<!-- blog posts -->
-{% for post in site.posts %}
-    <url>
-        <loc>{{ site.url }}{{ post.url }}</loc>
-        <lastmod>{{ post.date }}</lastmod>
-    </url>
-{% endfor %}
-
-<!-- pages -->
-{% for page in site.pages %}
-    <url>
-        <loc>{{ site.url }}{{ page.url }}</loc>
-        <lastmod>{{ page.date }}</lastmod>
-    </url>
-{% endfor %}
-
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for post in site.posts %}
+  <url>
+    <loc>{{ post.url | absolute_url }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
+  </url>
+{%- endfor %}
+  <url><loc>{{ '/' | absolute_url }}</loc></url>
+{%- comment %} Titled pages only, which leaves out stylesheets, feeds and search {% endcomment %}
+{%- for page in site.pages %}
+{%- if page.title and page.url != '/404.html' and page.url != '/' %}
+  <url><loc>{{ page.url | replace: '.html', '' | absolute_url }}</loc></url>
+{%- endif %}
+{%- endfor %}
 </urlset>
