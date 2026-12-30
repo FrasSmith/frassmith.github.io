@@ -1,13 +1,18 @@
 ---
-layout: default
+layout: post
 title: Fifty photographs
-permalink: /portfolio/
-snippet: A selection of fifty photographs by Fraser Smith.
+date: 2026-12-30 08:01
+category:
+author: Fraser Smith
+tags: [photography, portfolio]
+image: /img/portfolio/small/the-walk.jpg
+summary: A selection of fifty photographs taken between 2008 and 2026.
 ---
+<p><em>A selection of fifty photographs taken between 2008 and 2026.</em></p>
+<!--more-->
 <style>
-.portfolio h1{margin-bottom:12px}
 .portfolio h2{margin:0 0 16px}
-.portfolio section{padding-top:36px;scroll-margin-top:12px}
+.portfolio section{padding-top:36px}
 .portfolio-nav{display:flex;flex-wrap:wrap;gap:4px 20px}
 .portfolio-nav a{line-height:32px}
 .portfolio-grid{display:flex;flex-wrap:wrap;gap:28px 16px}
@@ -29,15 +34,14 @@ snippet: A selection of fifty photographs by Fraser Smith.
 </style>
 
 <div class="portfolio">
-  <h1>{{ page.title }}</h1>
   <nav class="portfolio-nav" aria-label="Portfolio categories">
     {%- for group in site.data.portfolio %}
     <a href="#{{ group.id }}">{{ group.title }}</a>
     {%- endfor %}
   </nav>
   {% for group in site.data.portfolio %}
-  <section id="{{ group.id }}">
-    <h2>{{ group.title }}</h2>
+  <section>
+    <h2 id="{{ group.id }}">{{ group.title }}</h2>
     <div class="portfolio-grid">
       {%- for photo in group.photos %}
       <figure style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 4 }}">

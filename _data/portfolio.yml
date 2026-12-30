@@ -1,4 +1,4 @@
-# Photos shown on /portfolio/. Images live in img/portfolio/large and img/portfolio/small.
+# Photos shown in the "Fifty photographs" post. Images live in img/portfolio/large and img/portfolio/small.
 - title: "People passing"
   id: people
   photos:
