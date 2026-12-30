@@ -1,0 +1,99 @@
+---
+layout: default
+title: Portfolio
+permalink: /portfolio/
+snippet: A selection of fifty photographs by Fraser Smith.
+---
+<style>
+.portfolio h1{margin-bottom:12px}
+.portfolio h2{margin:0 0 16px}
+.portfolio section{padding-top:36px;scroll-margin-top:12px}
+.portfolio-nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+.portfolio-nav a{line-height:32px}
+.portfolio-grid{display:flex;flex-wrap:wrap;gap:28px 16px}
+.portfolio-grid::after{content:"";flex:10 0 0}
+.portfolio figure{flex:var(--r) 1 calc(var(--r)*250px);min-width:0;margin:0}
+.portfolio figure a{display:block;cursor:zoom-in}
+.portfolio figure img{display:block;width:100%;height:auto}
+.portfolio figcaption{padding-top:8px;font-size:16px;line-height:1.35}
+.portfolio figcaption small{display:block;font-size:13.5px;color:#666}
+.viewer{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#0c0c0c;color:#f1f1f1}
+.viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.viewer img{width:100%;height:100%;object-fit:contain;padding:16px;box-sizing:border-box}
+.viewer-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:8px 20px 18px}
+.viewer-bar p{flex:1 1 240px;margin:0}
+.viewer-bar small{display:block;color:#b5b5b5}
+.viewer button{font:inherit;color:inherit;background:#2a2a2a;border:0;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
+.viewer button:hover{background:#404040}
+@media(max-width:600px){.portfolio figure{flex:1 1 100%}}
+</style>
+
+<div class="portfolio">
+  <h1>{{ page.title }}</h1>
+  <nav class="portfolio-nav" aria-label="Portfolio categories">
+    {%- for group in site.data.portfolio %}
+    <a href="#{{ group.id }}">{{ group.title }}</a>
+    {%- endfor %}
+  </nav>
+  {% for group in site.data.portfolio %}
+  <section id="{{ group.id }}">
+    <h2>{{ group.title }}</h2>
+    <div class="portfolio-grid">
+      {%- for photo in group.photos %}
+      <figure style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 4 }}">
+        <a href="{{ '/img/portfolio/large/' | append: photo.file | relative_url }}"><img src="{{ '/img/portfolio/small/' | append: photo.file | relative_url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>
+        <figcaption><strong>{{ photo.title | escape }}</strong><small>{{ photo.details | escape }}</small></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+
+<dialog class="viewer" id="viewer" aria-label="Photo viewer">
+  <img alt="">
+  <div class="viewer-bar">
+    <p><strong></strong><small></small></p>
+    <button type="button" data-step="-1">Previous</button>
+    <button type="button" data-step="1">Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var viewer = document.getElementById('viewer');
+  var links = Array.from(document.querySelectorAll('.portfolio figure a'));
+  var current = 0;
+
+  function show(i) {
+    current = (i + links.length) % links.length;
+    var link = links[current], caption = link.nextElementSibling, img = viewer.querySelector('img');
+    img.src = link.href;
+    img.alt = link.querySelector('img').alt;
+    viewer.querySelector('strong').textContent = caption.querySelector('strong').textContent;
+    viewer.querySelector('small').textContent = caption.querySelector('small').textContent;
+    if (!viewer.open) viewer.showModal();
+  }
+
+  links.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      show(i);
+    });
+  });
+  viewer.addEventListener('click', function (e) {
+    if (e.target.dataset.step) show(current + Number(e.target.dataset.step));
+    if ('close' in e.target.dataset) viewer.close();
+  });
+  viewer.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+  viewer.addEventListener('close', function () {
+    links[current].focus({ preventScroll: true });
+    links[current].scrollIntoView({ block: 'center' });
+  });
+})();
+</script>
