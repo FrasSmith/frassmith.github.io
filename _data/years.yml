@@ -1,0 +1,191 @@
+# The picture of each year. Used by the home page and the "25 a year" post.
+# To add a year: add its page under photos/ and an entry here.
+- year: 2000
+  file: chocorua-last-light.jpg
+  width: 1712
+  height: 1368
+  title: "Chocorua, last light"
+  details: "Chocorua Lake, New Hampshire · 7 October 2000 · Olympus C-2500L"
+  alt: "Red maples and white birches beside a lake with autumn reflections."
+- year: 2001
+  file: the-joshua-tree.jpg
+  width: 1712
+  height: 1368
+  title: "The Joshua tree"
+  details: "Joshua Tree National Park · 15 August 2001"
+  alt: "A large, rounded Joshua tree against a deep blue sky."
+- year: 2002
+  file: the-green-cove.jpg
+  width: 1712
+  height: 1368
+  title: "The green cove"
+  details: "Near Tintagel, Cornwall · 15 April 2002 · Olympus C-2500L"
+  alt: "Waves curl into a turquoise bay below dark headlands."
+- year: 2003
+  file: eye-contact.jpg
+  width: 2600
+  height: 1214
+  title: "Eye contact"
+  details: "Probably Noss, Shetland · 11 June 2003 · Nikon D100"
+  alt: "A gannet glides overhead with wings spread, looking down."
+- year: 2004
+  file: storm-light.jpg
+  width: 2600
+  height: 1729
+  title: "Storm light"
+  details: "Near Ransdorp, north of Amsterdam · 7 March 2004"
+  alt: "A golden field and a row of houses beneath a dark blue storm sky."
+- year: 2005
+  file: evening-rush.jpg
+  width: 2600
+  height: 1771
+  title: "Evening rush"
+  details: "Shanghai · 20 December 2005 · Konica Minolta DiMAGE A200"
+  alt: "Cars on a wide, gold-lit road between towers at sunset."
+- year: 2006
+  file: heron-on-the-weir.jpg
+  width: 2600
+  height: 1352
+  title: "Heron on the weir"
+  details: "Probably Milton Keynes · 14 October 2006 · Konica Minolta DiMAGE A200"
+  alt: "A heron stands on the curved wall of a weir in a lake lost in fog, in black and white."
+- year: 2007
+  file: back-to-back.jpg
+  width: 2494
+  height: 1837
+  title: "Back to back"
+  details: "Canary Wharf, London · 23 February 2007 · Nikon D40"
+  alt: "Two polished bronze heads face in opposite directions, in black and white."
+- year: 2008
+  file: looking-up.jpg
+  width: 2600
+  height: 1462
+  title: "Looking up"
+  details: "Bloomsbury, London · 28 May 2008 · Nikon D40"
+  alt: "A man in a suit walks past a huge black and white mural of a boy looking upwards."
+- year: 2009
+  file: the-fisherman-and-his-umbrella.jpg
+  width: 1740
+  height: 2600
+  title: "The fisherman and his umbrella"
+  details: "Xiandu, Zhejiang · 5 October 2009 · Fujifilm FinePix S5 Pro"
+  alt: "A man with an umbrella and a long rod stands on a rock, reflected in still water before an arched bridge."
+- year: 2010
+  file: the-man-in-the-doorway.jpg
+  width: 2049
+  height: 2048
+  title: "The man in the doorway"
+  details: "Southern Anhui · 9 April 2010 · Ricoh GR Digital III"
+  alt: "A man with his hands behind his back looks out through a tall doorway into bright light."
+- year: 2011
+  file: the-morning-paper.jpg
+  width: 1733
+  height: 2600
+  title: "The morning paper"
+  details: "Jing'an Temple, Shanghai · 26 December 2011 · Ricoh GR Digital III"
+  alt: "A man in a long robe and tall hat reads a newspaper in a shaft of sunlight."
+- year: 2012
+  file: the-end-of-the-jetty.jpg
+  width: 2569
+  height: 1713
+  title: "The end of the jetty"
+  details: "Probably Zhoushan, Zhejiang · 9 June 2012 · Ricoh GR Digital III"
+  alt: "A lone figure stands on a stepped stone jetty above a flat, pale sea, in black and white."
+- year: 2013
+  file: walking-through-the-wheat.jpg
+  width: 2600
+  height: 1462
+  title: "Walking through the wheat"
+  details: "14 October 2013 · Panasonic Lumix GF6"
+  alt: "Black and white photo of a woman with her hair tied up, phone in hand, walking past a hoarding printed with giant ears of wheat."
+- year: 2014
+  file: butterfly-on-the-nose.jpg
+  width: 2600
+  height: 2600
+  title: "Butterfly on the nose"
+  details: "Probably Penang, Malaysia · 26 January 2014 · Panasonic Lumix GF6"
+  alt: "Close black and white photo of a face in glasses with an orange and black butterfly, in full colour, sitting on the nose."
+- year: 2015
+  file: six-rows-on-a-red-mountain.jpg
+  width: 2572
+  height: 2572
+  title: "Six rows on a red mountain"
+  details: "Probably Impression Lijiang, Yunnan · 3 July 2015 · Fujifilm X100T"
+  alt: "Photo of six long rows of performers carrying baskets along paths cut across a bright red stage set, under grey cloud."
+- year: 2016
+  file: which-one-is-the-mannequin-.jpg
+  width: 2048
+  height: 2048
+  title: "Which one is the mannequin?"
+  details: "30 September 2016 · Fujifilm X100T"
+  alt: "Photo of a woman in bright pink trousers standing next to a mannequin wearing the same bright pink trousers."
+- year: 2017
+  file: passing-the-runner.jpg
+  width: 2600
+  height: 1987
+  title: "Opposite directions"
+  details: "Shanghai · 8 June 2017 · Canon EOS M6"
+  alt: "Black and white view of a woman walking past a shop window, looking at her phone, while a man on a large poster behind strides towards her."
+- year: 2018
+  file: good-news-at-the-market.jpg
+  width: 2600
+  height: 1734
+  title: "Good news at the market"
+  details: "Shanghai · 27 December 2018 · Canon EOS M6"
+  alt: "An elderly woman in a woolly hat laughs broadly, leaning on a shopping trolley with bags of vegetables on top."
+- year: 2019
+  file: red-at-the-bottom.jpg
+  width: 2600
+  height: 1734
+  title: "Red at the bottom"
+  details: "Probably the Yilan coast, Taiwan · 23 July 2019 · Canon EOS M6"
+  alt: "A woman in a red dress and sunglasses stretches out her arms on a dark stone floor, seen from high above through an eight-sided stairwell."
+- year: 2020
+  file: even-the-statue.jpg
+  width: 2600
+  height: 1734
+  title: "Even the statue"
+  details: "Shanghai · 11 June 2020 · Canon EOS M5"
+  alt: "Close view of a bronze statue holding a phone to its ear and wearing a pale blue face mask."
+- year: 2021
+  file: x-marks-the-spot.jpg
+  width: 2600
+  height: 1734
+  title: "X marks the spot"
+  details: "Probably Huaihai Road, Shanghai · 22 April 2021 · Canon EOS M5"
+  alt: "A couple in face masks walking past a huge orange hoarding, exactly where two printed ribbons cross behind them in an X."
+- year: 2022
+  file: five-minutes-off.jpg
+  width: 2600
+  height: 1733
+  title: "Five minutes off"
+  details: "Shanghai · 12 April 2022 · Canon EOS M5"
+  alt: "Two people in white protective suits sit resting on dark stone steps in the sun while a third, fully hooded, walks past."
+- year: 2023
+  file: zebra-crossing.jpg
+  width: 1950
+  height: 2600
+  title: "Zebra crossing"
+  details: "At home · 17 December 2023 · Redmi Note 12 Pro+"
+  alt: "A white cat draped over the top of a cabinet by a window, striped from head to paw by sunlight through blinds."
+- year: 2024
+  file: shadow-and-stranger.jpg
+  width: 2600
+  height: 2600
+  title: "Shadow and stranger"
+  details: "The Guildhall, Northampton · 22 October 2024 · Ricoh GR IIIx"
+  alt: "Black and white picture of a hooded figure striding past a stone building, with a lamp post’s shadow and their own on the wall behind."
+- year: 2025
+  file: a-word-with-the-professor.jpg
+  width: 2599
+  height: 2600
+  title: "A word with the professor"
+  details: "Probably the West Bund, Shanghai · 20 April 2025 · Ricoh GR IIIx"
+  alt: "Black and white picture of a fluffy white cat in tiny round spectacles, looking down at a hand pointing towards it."
+- year: 2026
+  file: waiting-to-charge.jpg
+  width: 2600
+  height: 1465
+  title: "Waiting to charge"
+  details: "22 March 2026 · Nothing phone"
+  alt: "High-key black and white view of two electric car chargers standing in an empty, foggy car park."

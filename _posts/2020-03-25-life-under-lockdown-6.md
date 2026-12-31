@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Life Under Lockdown 6
+series: Life Under Lockdown
+part: 6
 subtitle: A bit of excitement
 date: 2020-03-25 18:30
 category:

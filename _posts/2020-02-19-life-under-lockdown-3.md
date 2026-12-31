@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Life Under Lockdown 3
+series: Life Under Lockdown
+part: 3
 subtitle: Shanghai Lockdown, the New Normal
 date: 2020-02-19 21:00
 category:

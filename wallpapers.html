@@ -1,0 +1,97 @@
+---
+layout: page
+title: Wallpapers
+permalink: /wallpapers/
+snippet: A new page showing thumbnails for all of my free wallpapers that have now been open sourced on github.
+description: 'Free desktop wallpapers from my own photographs, open sourced on GitHub.'
+---
+<p>Free desktop wallpapers from my own photographs. Select one to see it larger and download the full-size file. They’re shared under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike licence</a>, and the whole set is <a href="https://github.com/FrasSmith/wallpapers">on GitHub</a>.</p>
+
+<div class="wallpapers">
+{%- for item in site.data.wallpapers %}
+  {%- assign width = item.width | default: 16 %}{% assign height = item.height | default: 9 %}
+  {%- assign full = site.imagebase | append: item.file %}
+  {%- capture alt %}{% if item.alt %}{{ item.alt }}{% else %}Abstract wallpaper {{ forloop.index }}{% endif %}{% endcapture %}
+  <a href="{{ full }}" style="--r:{{ width | times: 1.0 | divided_by: height | round: 3 }}" data-info="{% if item.width %}{{ item.width }} × {{ item.height }}{% endif %}{% if item.mb %}, {{ item.mb }} MB{% endif %}"><img src="https://images.weserv.nl/?url={{ full | url_encode }}&amp;w=640&amp;output=jpg&amp;q=75" width="{{ width }}" height="{{ height }}" alt="{{ alt | escape }}"{% if forloop.index > 16 %} loading="lazy"{% endif %}></a>
+{%- endfor %}
+</div>
+
+<dialog class="viewer" id="viewer" aria-label="Wallpaper viewer">
+  <img alt="">
+  <div class="viewer-bar">
+    <p aria-live="polite"><span></span><small></small></p>
+    <a class="button" download>Download full size</a>
+    <button type="button" data-step="-1">Previous</button>
+    <button type="button" data-step="1">Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var viewer = document.getElementById('viewer'), links = Array.from(document.querySelectorAll('.wallpapers a'));
+  var picture = viewer.querySelector('img'), save = viewer.querySelector('.button'), current = 0;
+  var place = viewer.querySelector('span'), info = viewer.querySelector('small');
+
+  function show(i) {
+    current = (i + links.length) % links.length;
+    var link = links[current], thumb = link.querySelector('img');
+    // The thumbnail fills in while a screen-sized copy loads. The full-size file is only fetched on download.
+    picture.src = thumb.currentSrc || thumb.src;
+    picture.alt = thumb.alt;
+    var larger = new Image();
+    larger.onload = function () { if (links[current] === link) picture.src = larger.src; };
+    larger.src = thumb.src.replace('w=640', 'w=2000&we');
+    place.textContent = (current + 1) + ' of ' + links.length;
+    info.textContent = link.dataset.info.replace(/^, /, '');
+    save.href = link.href;
+    if (!viewer.open) viewer.showModal();
+  }
+
+  links.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      show(i);
+    });
+  });
+
+  // Browsers only save files from another site if the page fetches them first
+  save.addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    if (save.getAttribute('aria-disabled') === 'true') return;
+    var url = save.href;
+    save.setAttribute('aria-disabled', 'true');
+    save.textContent = 'Downloading…';
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.blob();
+    }).then(function (file) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(file);
+      a.download = decodeURIComponent(url.split('/').pop());
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000);
+    }).catch(function () {
+      window.open(url, '_blank', 'noopener');
+    }).then(function () {
+      save.removeAttribute('aria-disabled');
+      save.textContent = 'Download full size';
+    });
+  });
+
+  viewer.addEventListener('click', function (e) {
+    if (e.target.dataset.step) show(current + Number(e.target.dataset.step));
+    if ('close' in e.target.dataset) viewer.close();
+  });
+  viewer.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+  viewer.addEventListener('close', function () {
+    links[current].focus({ preventScroll: true });
+    links[current].scrollIntoView({ block: 'center' });
+  });
+})();
+</script>

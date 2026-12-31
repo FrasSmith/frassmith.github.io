@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 3
+series: Camera Life
+part: 3
+headline: "Minolta XG/M"
 subtitle: Part 3 - Minolta XG/M
 date: 2020-03-11 17:00
 category:

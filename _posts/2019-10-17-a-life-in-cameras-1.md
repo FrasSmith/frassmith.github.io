@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 1
+series: Camera Life
+part: 1
+headline: "Kodak Instamatic and the Embarrassed Sheep"
 subtitle: Part 1 - Kodak Instamatic and the Embarrassed Sheep
 date: 2019-10-17 11:01
 category:

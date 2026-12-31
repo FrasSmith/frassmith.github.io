@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 6
+series: Camera Life
+part: 6
+headline: "Lightning Strikes Twice"
 subtitle: Part 6 - Lightning Strikes Twice
 date: 2020-08-13 12:00
 category: tutorial, photography

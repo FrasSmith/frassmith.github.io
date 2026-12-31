@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Life Under Lockdown 2
+series: Life Under Lockdown
+part: 2
 subtitle: Shanghai during the <del>Coronavirus</del> Covid-19 Crisis
 date: 2020-02-12 17:45
 category:

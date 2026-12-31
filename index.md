@@ -6,4 +6,7 @@
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 #
 layout: home
+# Which year's picture opens the home page (see _data/years.yml)
+photo_year: 2006
 ---
+I'm Fraser Smith, a ~~fifty~~ sixty mumble mumble something year old developer and amateur photographer living in ~~Shanghai~~ the United Kingdom.

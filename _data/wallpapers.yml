@@ -1,0 +1,995 @@
+# The wallpapers page, in order. The files live in github.com/FrasSmith/wallpapers, under images/.
+# To add one, only "file" is needed. The rest is optional:
+#   width, height   lets the page lay it out by shape (16:9 is assumed otherwise)
+#   mb              file size, shown beside the download button
+#   alt             a short description for people who can't see it; skip it if the picture is too abstract
+- file: "wallpaper0135.jpg"
+  width: 6000
+  height: 3375
+  mb: 7.5
+  alt: "Dewdrops on long blades of grass, in black and white"
+- file: "wallpaper0136.jpg"
+  width: 6000
+  height: 3375
+  mb: 15.6
+  alt: "Dewdrops on long blades of golden grass"
+- file: "wallpaper0137.jpg"
+  width: 6000
+  height: 3375
+  mb: 13.2
+  alt: "Tall seed heads in front of a pale sun over water"
+- file: "wallpaper0138.jpg"
+  width: 6000
+  height: 3375
+  mb: 6.6
+  alt: "Tall seed heads in front of a pale sun over water, in black and white"
+- file: "wallpaper0139.jpg"
+  width: 6000
+  height: 3375
+  mb: 5.8
+  alt: "A small boat on still water under a cloudy sky, in black and white"
+- file: "meadow.jpg"
+  width: 6000
+  height: 3375
+  mb: 11.0
+  alt: "Green meadow grass with a painted texture"
+- file: "droplet.jpg"
+  width: 6000
+  height: 3375
+  mb: 19.9
+  alt: "A large water drop resting on a green lotus leaf"
+- file: "pads.jpg"
+  width: 6000
+  height: 3375
+  mb: 13.8
+  alt: "Green lily pads scattered on black water"
+- file: "meadow2.jpg"
+  width: 1440
+  height: 810
+  mb: 0.3
+  alt: "Meadow grass in orange and blue, with a painted texture"
+- file: "meadow3.jpg"
+  width: 1440
+  height: 810
+  mb: 0.3
+  alt: "Yellow and green meadow, like thick oil paint"
+- file: "lotus.jpg"
+  width: 1440
+  height: 810
+  mb: 0.4
+  alt: "Lily pads on rippled water, like an oil painting"
+- file: "abstract-drop.jpg"
+  width: 1440
+  height: 810
+  mb: 0.2
+  alt: "A water drop on a lotus leaf, recoloured in orange and blue"
+- file: "wall2.jpg"
+  width: 5530
+  height: 3110
+  mb: 19.6
+  alt: "Cracked yellow plaster wall with a filled-in square"
+- file: "fence-bw.jpg"
+  width: 5958
+  height: 3351
+  mb: 7.4
+  alt: "Wire fence with a blurred gap between trees, in black and white"
+- file: "fence.jpg"
+  width: 5958
+  height: 3351
+  mb: 13.9
+  alt: "Rusty wire fence with a blurred gap between trees"
+- file: "panel.jpg"
+  width: 5967
+  height: 3357
+  mb: 14.8
+  alt: "Pale corrugated metal with a line of rusty bolts"
+- file: "concrete.jpg"
+  width: 6000
+  height: 3375
+  mb: 20.1
+  alt: "Rough concrete with flaking white paint"
+- file: "grass.jpg"
+  width: 6000
+  height: 3375
+  mb: 14.7
+  alt: "Dry golden grasses bending in the wind"
+- file: "sunrise-window2.jpg"
+  width: 6000
+  height: 3375
+  mb: 2.9
+  alt: "Fine water droplets on glass, lit gold"
+- file: "sunrise-window1.jpg"
+  width: 4000
+  height: 2250
+  mb: 1.2
+  alt: "Water droplets on dark glass around a golden glow"
+- file: "1933-1.jpg"
+  width: 5647
+  height: 3176
+  mb: 2.1
+  alt: "Stacked round tins with vintage portraits of women on the lids"
+- file: "1933-2.jpg"
+  width: 5647
+  height: 3176
+  mb: 2.0
+  alt: "Stacked round tins with vintage portraits, in muted colours"
+- file: "lupu-sunset.jpg"
+  width: 5342
+  height: 3005
+  mb: 1.6
+  alt: "Golden sunrise light on a glass tower and the city behind"
+- file: "sunset-lupu.jpg"
+  width: 5954
+  height: 3348
+  mb: 1.1
+  alt: "City rooftops in shadow at sunrise under a purple and orange sky"
+- file: "LuPuBridge.jpg"
+  width: 5505
+  height: 3097
+  mb: 0.6
+  alt: "The underside of a bridge stretching across a misty river"
+- file: "rail.jpg"
+  width: 6000
+  height: 3375
+  mb: 1.4
+  alt: "Mudflats fading into white mist"
+- file: "refdrill.jpg"
+  width: 4000
+  height: 2250
+  mb: 0.7
+  alt: "A rusty, fan-shaped piece of metal reflected in a puddle"
+- file: "bench.jpg"
+  width: 4206
+  height: 2366
+  mb: 2.1
+  alt: "Pools of rainwater on dark wooden boards"
+- file: "ybax.jpg"
+  width: 5840
+  height: 3285
+  mb: 15.4
+  alt: "Close view of coloured X, Y, A and B buttons on a game controller"
+- file: "ice4.jpg"
+  width: 5169
+  height: 2908
+  mb: 18.8
+  alt: "Pale blue ice with fine white cracks"
+- file: "ice3.jpg"
+  width: 6000
+  height: 3375
+  mb: 32.2
+  alt: "Deep blue ice with bright cracks and bubbles"
+- file: "ice2.jpg"
+  width: 6000
+  height: 3375
+  mb: 21.8
+  alt: "Cracks and bubbles in ice, in black and white"
+- file: "ice1.jpg"
+  width: 6000
+  height: 3375
+  mb: 19.6
+  alt: "Cloudy pale blue ice"
+- file: "spring.jpg"
+  width: 6000
+  height: 3375
+  mb: 16.3
+  alt: "Close view of a rusty metal spring"
+- file: "cubes.jpg"
+  width: 5877
+  height: 3306
+  mb: 12.6
+  alt: "White cubes rising in steps from a grid"
+- file: "crossings.jpg"
+  width: 4958
+  height: 2789
+  mb: 8.8
+  alt: "White stripes of two zebra crossings meeting on black tarmac"
+- file: "lightning-denoised.jpg"
+  width: 6000
+  height: 3375
+  mb: 5.0
+  alt: "Forked lightning across a purple and blue sky"
+- file: "coffee-oil-2.jpg"
+  width: 4096
+  height: 2304
+  mb: 2.4
+  alt: "Coffee bubbles in blue and orange, like an oil painting"
+- file: "coffee-oil.jpg"
+  width: 4096
+  height: 2304
+  mb: 2.6
+  alt: "Coffee froth in orange and white, like an oil painting"
+- file: "kriss-kross.jpg"
+  width: 4096
+  height: 2304
+  mb: 2.6
+  alt: "Crossing diagonal lines in orange and turquoise, like an oil painting"
+- file: "oil-soil.jpg"
+  width: 4096
+  height: 2304
+  mb: 2.9
+  alt: "Swirls of green and orange soil, like an oil painting"
+- file: "windows-oil.jpg"
+  width: 4096
+  height: 2304
+  mb: 3.1
+  alt: "Two shuttered windows in a yellow wall, like an oil painting"
+- file: "high-key-bw-leaf.jpg"
+  width: 3768
+  height: 2119
+  mb: 1.6
+  alt: "A single serrated leaf in soft light, in black and white"
+- file: "macro-dirt.jpg"
+  width: 6000
+  height: 3375
+  mb: 6.6
+  alt: "Close view of dark, crumbly soil"
+- file: "high-key-col-leaf.jpg"
+  width: 3768
+  height: 2119
+  mb: 1.4
+  alt: "A single serrated green leaf in soft light"
+- file: "metalfence.jpg"
+  width: 5895
+  height: 3316
+  mb: 3.9
+  alt: "Dented blue metal with streaks of rust"
+- file: "wall.jpg"
+  width: 6000
+  height: 3375
+  mb: 4.4
+  alt: "Pale pink wall with a filled-in square marked by rust"
+- file: "mudflats.jpg"
+  width: 5469
+  height: 3077
+  mb: 5.4
+  alt: "Rippled mudflats meeting a grey sky"
+- file: "powerstation.jpg"
+  width: 6000
+  height: 3375
+  mb: 4.0
+  alt: "Grey concrete building crossed by a diagonal staircase"
+- file: "bluewall.jpg"
+  width: 6000
+  height: 3377
+  mb: 4.3
+  alt: "Blue wall with a patch of bare pebbled render"
+- file: "greenwindow.jpg"
+  width: 5437
+  height: 3059
+  mb: 3.4
+  alt: "Green window with torn white paper stuck to the glass"
+- file: "coffee.jpg"
+  width: 5142
+  height: 2893
+  mb: 4.4
+  alt: "Bubbles in the froth of a cup of coffee"
+- file: "IMG_1070.jpg"
+  width: 5708
+  height: 3211
+  mb: 1.7
+  alt: "Soft purple fabric, mostly out of focus"
+- file: "IMG_1071.jpg"
+  width: 5973
+  height: 3359
+  mb: 2.1
+  alt: "Folds of purple woven fabric"
+- file: "IMG_1072.jpg"
+  width: 6000
+  height: 3375
+  mb: 1.4
+  alt: "Close view of blue woven denim"
+- file: "IMG_1073.jpg"
+  width: 6000
+  height: 3375
+  mb: 1.4
+  alt: "Close view of blue-grey woven denim"
+- file: "IMG_1074.jpg"
+  width: 6000
+  height: 3375
+  mb: 3.6
+  alt: "A seam in blue denim against a blurred background"
+- file: "IMG_1262.jpg"
+  width: 6000
+  height: 3375
+  mb: 0.7
+  alt: "Dark night sky with a bank of faint cloud"
+- file: "IMG_1263.jpg"
+  width: 6000
+  height: 3375
+  mb: 0.7
+  alt: "Almost black night sky with faint cloud"
+- file: "IMG_1265.jpg"
+  width: 6000
+  height: 3375
+  mb: 0.9
+  alt: "Pink glow of the sun behind misty trees"
+- file: "IMG_1266.jpg"
+  width: 6000
+  height: 3375
+  mb: 2.8
+  alt: "Pink glow low on the horizon under a deep blue sky"
+- file: "IMG_1944.jpg"
+  width: 6000
+  height: 3375
+  mb: 0.7
+  alt: "Pale, translucent crystal shapes against the dark"
+- file: "IMG_2220-1.jpg"
+  width: 6000
+  height: 3375
+  mb: 1.5
+  alt: "Hexagonal paving stones stretching into the distance, in black and white"
+- file: "IMG_2610.jpg"
+  width: 6000
+  height: 3375
+  mb: 1.9
+  alt: "Orange sunset clouds against a grey-blue sky"
+- file: "wallpaper0001.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.7
+  alt: "Thick red, orange and black paint"
+- file: "wallpaper0002.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Low view across wooden boards, in black and white"
+- file: "wallpaper0003.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.3
+  alt: "A metal strap and bolts on a battered case, in black and white"
+- file: "wallpaper0004.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "Rough plaster lit from the side"
+- file: "wallpaper0005.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.3
+  alt: "Rain running down a window, in black and white"
+- file: "wallpaper0006.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.4
+  alt: "Rain running down a window in warm light"
+- file: "wallpaper0007.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "Clear shallow water over green weed and sand"
+- file: "wallpaper0008.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.1
+  alt: "Dried pasta tubes lit from behind, very dark"
+- file: "wallpaper0009.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Dried pasta tubes lit from behind, in grey"
+- file: "wallpaper0010.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "Curls of ribbon-shaped pasta lit from behind"
+- file: "wallpaper0011.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "Prongs of a fork reflecting gold and blue light"
+- file: "wallpaper0012.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "Prongs of a fork reflecting gold and blue light, slightly paler"
+- file: "wallpaper0013.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.4
+  alt: "Heart-shaped leaves with raindrops, in black and white"
+- file: "wallpaper0014.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Blurred city lights, in black and white"
+- file: "wallpaper0015.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.1
+  alt: "Blurred city lights on a white background"
+- file: "wallpaper0016.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.1
+  alt: "Blurred city lights in gold and blue"
+- file: "wallpaper0017.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.8
+  alt: "Sunlight rippling on a blue swimming pool"
+- file: "wallpaper0018.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Close view of a pale fish with thick lips"
+- file: "wallpaper0019.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Small dark fish in clear green water"
+- file: "wallpaper0020.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.7
+  alt: "Tall rainforest trees under a blue sky"
+- file: "wallpaper0021.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Narrow city lane with overhead wires, in black and white"
+- file: "wallpaper0022.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.1
+  alt: "A metal bird on a studded wooden door"
+- file: "wallpaper0023.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Chinese roof tiles in rows, in brown and blue"
+- file: "wallpaper0024.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Chinese roof tiles in rows, in black and white"
+- file: "wallpaper0025.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.3
+  alt: "Pale shadow of a steel lattice on paving"
+- file: "wallpaper0026.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.8
+  alt: "Shadow of a steel lattice on paving, in black and white"
+- file: "wallpaper0027.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "A ring made of rounded beads on wood, in black and white"
+- file: "wallpaper0028.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "A beaded ring from above, in black and white"
+- file: "wallpaper0029.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.2
+  alt: "Scalloped edge of a leaf on rippled wood, in black and white"
+- file: "wallpaper0030.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.1
+  alt: "Overlapping sequins shining green, purple and red"
+- file: "wallpaper0031.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Overlapping sequins shining green, purple and red, with more contrast"
+- file: "wallpaper0032.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.3
+  alt: "Soft strands of orange and grey, blurred by movement"
+- file: "wallpaper0033.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.3
+  alt: "Blue and green shapes, blurred by movement"
+- file: "wallpaper0034.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Rows of glowing glass rods in orange, blue and green"
+- file: "wallpaper0035.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Curved roof of glass triangles, in black and white"
+- file: "wallpaper0036.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "A row of people sitting under a wall of Chinese lettering"
+- file: "wallpaper0037.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Metal panels with two round studs beside carved plaster"
+- file: "wallpaper0038.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.2
+  alt: "Blue glass and metal, out of focus"
+- file: "wallpaper0039.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.3
+  alt: "Green water weed below the surface of grey water"
+- file: "wallpaper0040.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Water weed below the surface, in black and white"
+- file: "wallpaper0041.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.1
+  alt: "Old stone and brick wall in brown and grey"
+- file: "wallpaper0042.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.0
+  alt: "Old stone and brick wall, in black and white"
+- file: "wallpaper0043.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Rough grey stone, sharp only in the middle"
+- file: "wallpaper0044.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Square paving stones seen at an angle"
+- file: "wallpaper0045.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.2
+  alt: "Orange and pale blue light, blurred by movement"
+- file: "wallpaper0046.jpg"
+  width: 2330
+  height: 1440
+  mb: 1.0
+  alt: "Carved wooden printing blocks with Chinese characters"
+- file: "wallpaper0047.jpg"
+  width: 2330
+  height: 1440
+  mb: 0.8
+  alt: "Carved wooden printing blocks with Chinese characters, in black and white"
+- file: "wallpaper0048.jpg"
+  width: 2048
+  height: 2048
+  mb: 0.6
+  alt: "Turquoise swirl of light"
+- file: "wallpaper0049.jpg"
+  width: 2048
+  height: 2048
+  mb: 0.3
+  alt: "Soft green swirl of light"
+- file: "wallpaper0050.jpg"
+  width: 2048
+  height: 2048
+  mb: 0.7
+  alt: "Green and blue swirl of light with dark edges"
+- file: "wallpaper0051.jpg"
+  width: 2048
+  height: 2048
+  mb: 0.3
+  alt: "Streaks of turquoise and blue light"
+- file: "wallpaper0052.jpg"
+  width: 2160
+  height: 1440
+  mb: 0.2
+  alt: "Wood grain, mostly out of focus, in black and white"
+- file: "wallpaper0053.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.7
+  alt: "Metal panel with worn shapes and small white figures"
+- file: "wallpaper0054.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.7
+  alt: "Carved metal rosette and feather pattern, in black and white"
+- file: "wallpaper0055.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Patterned stone floor reflecting a row of lights"
+- file: "wallpaper0056.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Shanghai skyline at night, with the Oriental Pearl Tower"
+- file: "wallpaper0057.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Shanghai skyline at night, with the Oriental Pearl Tower, in black and white"
+- file: "wallpaper0058.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Pink and red clouds filling the sky"
+- file: "wallpaper0059.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Streaks of city light in blue and brown"
+- file: "wallpaper0060.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Overlapping dark blue panels with light between them"
+- file: "wallpaper0061.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.2
+  alt: "Streaks of blue and green light"
+- file: "wallpaper0062.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Blurred figures behind turquoise glass"
+- file: "wallpaper0063.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.4
+  alt: "Growth rings and cracks in golden wood"
+- file: "wallpaper0064.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.3
+  alt: "Flowing grain in golden wood"
+- file: "wallpaper0065.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "The lit crown of Jin Mao Tower above Shanghai at night"
+- file: "wallpaper0066.jpg"
+  width: 1728
+  height: 1080
+  mb: 0.3
+  alt: "Shanghai skyline by day under a clear blue sky"
+- file: "wallpaper0067.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Cups and tall canisters with Chinese writing, in black and white"
+- file: "wallpaper0068.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.5
+  alt: "A small frog among bright green duckweed"
+- file: "wallpaper0069.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "An old brick gable and a modern tower against a grey sky"
+- file: "wallpaper0070.jpg"
+  width: 1569
+  height: 1050
+  mb: 0.7
+  alt: "Green bamboo seen through a long window"
+- file: "wallpaper0071.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.4
+  alt: "Bamboo seen through a long window, in black and white"
+- file: "wallpaper0072.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.2
+  alt: "Sunbeams spreading from behind a cloud"
+- file: "wallpaper0073.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "An old brick gable and a modern tower against a dark sky"
+- file: "wallpaper0074.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.3
+  alt: "Swirling fabric or weed with pale stalks, in black and white"
+- file: "wallpaper0075.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.3
+  alt: "Streaks of thin cloud over the sea at dusk"
+- file: "wallpaper0076.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.1
+  alt: "Sunset behind a low island, with streaks of cloud"
+- file: "wallpaper0077.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.2
+  alt: "Layers of grey and white storm cloud"
+- file: "wallpaper0078.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.3
+  alt: "A puffin sitting on a grassy cliff above the sea"
+- file: "wallpaper0079.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.1
+  alt: "Silhouette of a large seabird in flight, on grey"
+- file: "wallpaper0080.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Silhouette of a large seabird in flight, on blue"
+- file: "wallpaper0081.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.1
+  alt: "White water crashing down rocks into a turquoise sea"
+- file: "wallpaper0082.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.3
+  alt: "Rain running down a window in blue light"
+- file: "wallpaper0083.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.9
+  alt: "Graffiti of a pink monkey beside large letters"
+- file: "wallpaper0084.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "A wooden tray and a washboard hanging on a white wall"
+- file: "wallpaper0085.jpg"
+  width: 1920
+  height: 1080
+  mb: 0.6
+  alt: "Forested hills above a blue bay dotted with islands"
+- file: "wallpaper0086.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.1
+  alt: "Three geese on still, misty water"
+- file: "wallpaper0087.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "A heron on a curved weir in thick fog, in black and white"
+- file: "wallpaper0088.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Soft bands of blue, pink and purple"
+- file: "wallpaper0089.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.4
+  alt: "Yellow and blue sunset over a calm sea"
+- file: "wallpaper0090.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.2
+  alt: "Bands of gold light on the horizon over a calm sea"
+- file: "wallpaper0091.jpg"
+  width: 1680
+  height: 1050
+  mb: 0.2
+  alt: "Sunset behind a low island under a green and gold sky"
+- file: "wallpaper0092.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.5
+  alt: "Textured amber glass"
+- file: "wallpaper0093.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.6
+  alt: "Blue evening sky over a valley of dark hills"
+- file: "wallpaper0094.jpg"
+  width: 2560
+  height: 1440
+  mb: 0.6
+  alt: "Shadow of a steel lattice, almost black"
+- file: "wallpaper0095.jpg"
+  width: 2698
+  height: 1800
+  mb: 1.3
+  alt: "Rows of small tufts running into the distance, in black and white"
+- file: "wallpaper0096.jpg"
+  width: 2698
+  height: 1800
+  mb: 1.4
+  alt: "Rows of small tufts running into the distance, in orange and blue"
+- file: "wallpaper0097.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.6
+  alt: "Blurred city lights in pink, violet and gold"
+- file: "wallpaper0098.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.2
+  alt: "Soft blur of green and blue leaves"
+- file: "wallpaper0099.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.0
+  alt: "Soft blur of yellow and green leaves"
+- file: "wallpaper0100.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.4
+  alt: "Flaking wooden pillar between bright red panels"
+- file: "wallpaper0101.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.4
+  alt: "Paper umbrellas hanging from a ceiling, in black and white"
+- file: "wallpaper0102.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.3
+  alt: "A layer of white cloud seen from above"
+- file: "wallpaper0103.jpg"
+  width: 2560
+  height: 1440
+  mb: 1.7
+  alt: "A layer of white cloud seen from above, under a deeper blue sky"
+- file: "wallpaper0104.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.4
+  alt: "Rough sand with a dark ridge"
+- file: "wallpaper0105.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.9
+  alt: "Wisps of cloud over the sea, in black and white"
+- file: "wallpaper0106.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.8
+  alt: "Wisps of cloud over a dark sea"
+- file: "wallpaper0107.jpg"
+  width: 2880
+  height: 1620
+  mb: 2.0
+  alt: "Twisting branches against a pink and blue sky"
+- file: "wallpaper0108.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.2
+  alt: "Blurred branches against a pink and blue sky"
+- file: "wallpaper0109.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.6
+  alt: "Open fields and distant hills under a dark sky, in black and white"
+- file: "wallpaper0110.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.7
+  alt: "Blue hills beside calm water under a violet sky"
+- file: "wallpaper0111.jpg"
+  width: 2880
+  height: 1620
+  mb: 2.5
+  alt: "Old stone wall in warm light"
+- file: "wallpaper0112.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.8
+  alt: "Muddy brown water pouring over a rock"
+- file: "wallpaper0113.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.4
+  alt: "Mountain ridge showing through white cloud"
+- file: "wallpaper0114.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.4
+  alt: "Rocky mountain peak under grey cloud"
+- file: "wallpaper0115.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.5
+  alt: "Clear turquoise water over yellow stones"
+- file: "wallpaper0116.jpg"
+  width: 2880
+  height: 1800
+  mb: 2.6
+  alt: "Sun breaking from behind a cloud above dark trees"
+- file: "wallpaper0117.jpg"
+  width: 2880
+  height: 1800
+  mb: 1.5
+  alt: "Rocky mountain peak under grey cloud, in slightly cooler tones"
+- file: "wallpaper0118.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.4
+  alt: "Shanghai skyline under a big sky, in black and white"
+- file: "wallpaper0119.jpg"
+  width: 2700
+  height: 1800
+  mb: 2.2
+  alt: "A wave breaking on a pebble beach at sunset"
+- file: "wallpaper0120.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.9
+  alt: "Waves running up a long empty beach, in black and white"
+- file: "wallpaper0121.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.5
+  alt: "Sun reflected in a glass building"
+- file: "wallpaper0122.jpg"
+  width: 2880
+  height: 1800
+  mb: 0.2
+  alt: "Stars above a dark hillside of trees"
+- file: "wallpaper0123.jpg"
+  width: 2880
+  height: 1800
+  mb: 1.4
+  alt: "A cone-shaped hill and lake in pale mist, in black and white"
+- file: "wallpaper0124.jpg"
+  width: 2880
+  height: 1800
+  mb: 1.4
+  alt: "A cone-shaped hill and lake in pale blue mist"
+- file: "wallpaper0125.jpg"
+  width: 2880
+  height: 1800
+  mb: 1.3
+  alt: "Shanghai skyline under a black sky and bright cloud"
+- file: "wallpaper0126.jpg"
+  width: 2880
+  height: 1923
+  mb: 0.5
+  alt: "A pink water lily bud among round green pads"
+- file: "wallpaper0127.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.4
+  alt: "A sprig of pine needles against dark green"
+- file: "wallpaper0128.jpg"
+  width: 2880
+  height: 1620
+  mb: 3.9
+  alt: "Gold sunlight glittering on dark water"
+- file: "wallpaper0129.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.6
+  alt: "Large water droplets on glass in turquoise and brown"
+- file: "wallpaper0130.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.1
+  alt: "Large water droplets on glass in grey and brown"
+- file: "wallpaper0131.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.2
+  alt: "Large water droplets on glass in blue and purple"
+- file: "wallpaper0132.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.7
+  alt: "A weathered wooden beam with a crack in it"
+- file: "wallpaper0133.jpg"
+  width: 2880
+  height: 1620
+  mb: 1.0
+  alt: "Sunset over the sea behind a ship's wake"
+- file: "wallpaper0134.jpg"
+  width: 2880
+  height: 1620
+  mb: 0.4
+  alt: "Blue hills beside calm water under a violet sky, slightly lighter"

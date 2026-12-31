@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Life Under Lockdown 4
+series: Life Under Lockdown
+part: 4
 subtitle: Shanghai Lockdown, signs of improvement.
 date: 2020-02-26 19:30
 category:

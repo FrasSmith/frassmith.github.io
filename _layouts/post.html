@@ -1,27 +1,30 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+{%- assign heading = page.headline | default: page.title -%}
+<article class="post{% if page.wide %} post-wide{% endif %} h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
-  <header class="post-header">
-    <p class="post-meta">
-      <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">
-      {% if page.author %}{{ page.author }}{% else %}{{ site.author }}{% endif %}</span></span>
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-    </p>
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-  </header>
-
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
+  <div class="post-meta">
+    {% if page.series %}<p>{{ page.series }}, part {{ page.part }}</p>{% endif %}
+    <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %B %Y" }}</time>
+    <span class="p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person" hidden><span class="p-name" itemprop="name">{{ site.author }}</span></span>
   </div>
 
-  {%- if site.disqus.shortname -%}
-    {%- include disqus_comments.html -%}
-  {%- endif -%}
+  <div class="post-main">
+    <h1 class="post-title p-name" itemprop="name headline">{{ heading | escape }}</h1>
+
+    <div class="post-content e-content" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    {%- if page.series %}
+    {%- assign next_part = page.part | plus: 1 %}
+    {%- assign next = site.posts | where: "series", page.series | where: "part", next_part | first %}
+    {%- if next %}
+    <p class="post-next">Next in {{ page.series }}: <a href="{{ next.url | relative_url }}">{{ next.headline | default: next.title | escape }}</a></p>
+    {%- endif %}
+    {%- endif %}
+  </div>
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>

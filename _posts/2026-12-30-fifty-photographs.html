@@ -1,5 +1,6 @@
 ---
 layout: post
+wide: true
 title: Fifty photographs
 date: 2026-12-30 08:01
 category:
@@ -12,8 +13,7 @@ description: 'A selection of fifty photographs taken between 2008 and 2026.'
 <p><em>A selection of fifty photographs taken between 2008 and 2026.</em></p>
 <!--more-->
 <style>
-.page-content .wrapper{max-width:1400px}
-.portfolio-nav{position:sticky;top:0;z-index:2;display:flex;gap:24px;overflow-x:auto;margin-bottom:24px;background:#fdfdfd;border-bottom:1px solid #dcdcdc}
+.portfolio-nav{position:sticky;top:0;z-index:2;display:flex;gap:24px;overflow-x:auto;margin-bottom:24px;background:#2d2d2d;border-bottom:1px solid #4a4a4a}
 .portfolio-nav a{flex:none;line-height:48px}
 .portfolio figure{min-width:0;margin:0}
 .portfolio figure a{display:block;cursor:zoom-in}
@@ -25,15 +25,7 @@ description: 'A selection of fifty photographs taken between 2008 and 2026.'
 .portfolio-row figure{flex:var(--r) 1 0}
 .portfolio-row figure:only-child{max-width:min(100%,calc(82vh*var(--r)))}
 .portfolio figcaption{padding-top:12px;font-size:18px;line-height:1.3}
-.portfolio figcaption small{display:block;margin-top:4px;font-size:13.5px;color:#666}
-.viewer{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#0c0c0c;color:#f1f1f1}
-.viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
-.viewer img{width:100%;height:100%;object-fit:contain;padding:16px;box-sizing:border-box}
-.viewer-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:8px 20px 18px}
-.viewer-bar p{flex:1 1 240px;margin:0}
-.viewer-bar small{display:block;color:#b5b5b5}
-.viewer button{font:inherit;color:inherit;background:#2a2a2a;border:0;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
-.viewer button:hover{background:#404040}
+.portfolio figcaption small{display:block;margin-top:4px;font-size:13.5px;color:#bdbdbd}
 @media(max-width:720px){.portfolio-row{flex-direction:column;gap:36px}.portfolio-row figure{flex:none;width:100%}}
 </style>
 
@@ -62,7 +54,7 @@ description: 'A selection of fifty photographs taken between 2008 and 2026.'
 <dialog class="viewer" id="viewer" aria-label="Photo viewer">
   <img alt="">
   <div class="viewer-bar">
-    <p><strong></strong><small></small></p>
+    <p aria-live="polite"><strong></strong><small></small></p>
     <button type="button" data-step="-1">Previous</button>
     <button type="button" data-step="1">Next</button>
     <button type="button" data-close>Close</button>

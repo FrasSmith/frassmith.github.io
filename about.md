@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: About
 snippet: Just your common or garden about page.
 description: 'About Fraser Smith, a developer and amateur photographer living in the United Kingdom.'

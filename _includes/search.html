@@ -1,56 +1,32 @@
-<script src="https://code.jquery.com/jquery-3.3.1.min.js"
-			  integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
-			  crossorigin="anonymous"></script>
+<form class="search" method="get" action="{{ '/search' | relative_url }}" role="search">
+  <input type="search" name="q" aria-label="Search the posts" autofocus>
+  <button type="submit">Search</button>
+</form>
+<p class="search-status" role="status"></p>
+<ul class="search-results"></ul>
 
 <script>
-	function getUrlParameter(sParam) {
-    var sPageURL = decodeURIComponent(window.location.search.substring(1)),
-        sURLVariables = sPageURL.split('&'),
-        sParameterName,
-        i;
+(function () {
+  var q = (new URLSearchParams(location.search).get('q') || '').trim();
+  var status = document.querySelector('.search-status'), list = document.querySelector('.search-results');
+  document.querySelector('.search input').value = q;
+  if (!q) return;
+  var words = q.toLowerCase().split(/\s+/);
 
-    for (i = 0; i < sURLVariables.length; i++) {
-      sParameterName = sURLVariables[i].split('=');
-
-      if (sParameterName[0] === sParam) {
-        return sParameterName[1] === undefined ? true : sParameterName[1];
-      }
-    }
-	};
-
-	$(document).ready(function() {
-
-		var ul = $(".post-list"),
-		    q = getUrlParameter("q"),
-		    re = new RegExp(q, "gi");
-
-		$.getJSON('{{ "/assets/search.json" | absolute_url }}', function(data) {
-			for (var i = 0; i < data.length; i++) {
-				var matching = false;
-				if (data[i].title.search(re) >= 0) {
-					matching = true;
-				} else if (data[i].date.search(re) >= 0) {
-					matching = true;
-				} else if (data[i].category.search(re) >= 0) {
-					matching = true;
-				} else if (data[i].tags.search(re) >= 0) {
-					matching = true;
-				} else if (data[i].content.search(re) >= 0) {
-					matching = true;
-				}
-
-				if (matching == true) {
-					ul.append(
-						$('<li>').append(
-							$('<span>', {'class': 'post-meta', 'text': data[i].date}),
-							$('<h3>').append(
-								$('<a>', {'class': 'post-link', 'href': data[i].url, 'text': data[i].title})
-							)
-						)
-					);
-				}
-			}
-		});
-
-	});
+  fetch('{{ "/assets/search.json" | relative_url }}').then(function (r) { return r.json(); }).then(function (posts) {
+    var found = posts.filter(function (p) {
+      var text = [p.title, p.date, p.category, p.tags, p.content].join(' ').toLowerCase();
+      return words.every(function (w) { return text.indexOf(w) >= 0; });
+    });
+    status.textContent = found.length ? '' : 'Nothing found for “' + q + '”.';
+    found.forEach(function (p) {
+      var li = document.createElement('li'), a = document.createElement('a'), date = document.createElement('span');
+      a.href = p.url;
+      a.textContent = p.title;
+      date.textContent = p.date;
+      li.append(a, date);
+      list.append(li);
+    });
+  }).catch(function () { status.textContent = 'Search isn’t working just now. Every post is listed on the home page.'; });
+})();
 </script>

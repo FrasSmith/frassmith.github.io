@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 4
+series: Camera Life
+part: 4
+headline: "Olympus XA 1984..."
 subtitle: Part 4 - Olympus XA 1984...
 date: 2020-03-18 18:00
 category:
@@ -45,7 +48,7 @@ My absolute last outing with the XA was on a photo-walk in Shanghai in 2016. I t
 I'll finish with a few photos of wadlopen in the Netherlands. All the best!
 
 <div>
-<img src="/img/wl1.jpg" alt="Wadlopen 1" class="pic" /><img src="/img/wl2.jpg" alt="Wadlopen 2" class="pic" /><img src="/img/wl3.jpg" alt="Wadlopen 3" class="pic" /><img src="/img/wl4.jpg" alt="Wadlopen 4" class="pic" /><img src="/img/wl5.jpg" alt="Wadlopen 5" class="pic" /><img src="/img/wl6.jpg" alt="Wadlopen 6" class="pic" />
+<img src="/img/wl1.jpg" alt="Walkers wading through shallow water on the mudflats, one of them splashing" class="pic" /><img src="/img/wl2.jpg" alt="Wide sky over mudflats with a distant line of posts" class="pic" /><img src="/img/wl3.jpg" alt="A walker with a rucksack following a line of people across the mudflats" class="pic" /><img src="/img/wl4.jpg" alt="A group of walkers spread out across wet mud" class="pic" /><img src="/img/wl5.jpg" alt="Broken wooden posts sticking out of the mudflats" class="pic" /><img src="/img/wl6.jpg" alt="Muddy legs and boots sinking into deep mud" class="pic" />
 </div>
 
 

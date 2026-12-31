@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 5
+series: Camera Life
+part: 5
+headline: "New medium, new eyes"
 subtitle: Part 5 - New medium, new eyes
 date: 2020-04-02 12:00
 category:
@@ -34,5 +37,5 @@ The visit was a success, we went to Mount St. Helens, its landscape still showin
 
 The second Terragen Intercontinental Conference took place a year later in Los Angeles and coincided with SIGGRAPH2001. This one was truly intercontinental with attendees from the UK, the USA, and New Zealand. Matt (living in LA by this time) was there as was Terragen's Macintosh coder, Jo, from New Zealand, and Ken Musgrave who was promoting his new product, "Mojoworld" that year. Tim and I still managed to grab a day off From the hectic foot pounding schedule of the exhibition halls and head out to Joshua Tree National Park with our C2500Ls.
 
-<img src="/img/2500-1.jpg" alt="2500-1" class="pic"/><img src="/img/2500-2.jpg" alt="2500-2" class="pic"/><img src="/img/2500-3.jpg" alt="2500-3" class="pic"/><img src="/img/2500-4.jpg" alt="2500-4" class="pic"/><img src="/img/2500-5.jpg" alt="2500-5" class="pic"/><img src="/img/2500-6.jpg" alt="2500-6" class="pic"/>
+<img src="/img/2500-1.jpg" alt="Mount St. Helens with snow near its broken summit" class="pic"/><img src="/img/2500-2.jpg" alt="A man in shorts leaning on a tall bank of snow" class="pic"/><img src="/img/2500-3.jpg" alt="Mount Shuksan, snow-capped above dark forest" class="pic"/><img src="/img/2500-4.jpg" alt="A group of people gathered round a conference table" class="pic"/><img src="/img/2500-5.jpg" alt="Joshua trees in a desert with mountains behind" class="pic"/><img src="/img/2500-6.jpg" alt="A spiky yucca and a Joshua tree in the desert" class="pic"/>
 

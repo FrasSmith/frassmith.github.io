@@ -1,16 +1,16 @@
 ---
 layout: null
 ---
-{% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
 [
-  {% for post in site.posts %}
-    {
-      "title"    : "{{ post.title | escape }}",
-      "content"  : "{{ post.content | slugify | split: '-' | uniq | join }}",
-      "category" : "{{ post.category }}",
-      "tags"     : "{{ post.tags | join: ', ' }}",
-      "url"      : "{{ post.url | relative_url }}",
-      "date"     : "{{ post.date | date: date_format }}"
-    } {% unless forloop.last %},{% endunless %}
-  {% endfor %}
+  {%- for post in site.posts %}
+  {%- capture title %}{% if post.headline %}{{ post.title }}: {{ post.headline }}{% else %}{{ post.title }}{% endif %}{% endcapture %}
+  {
+    "title": {{ title | jsonify }},
+    "content": {{ post.content | strip_html | downcase | split: ' ' | uniq | join: ' ' | jsonify }},
+    "category": {{ post.category | default: "" | jsonify }},
+    "tags": {{ post.tags | join: ', ' | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "date": {{ post.date | date: "%-d %B %Y" | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+  {%- endfor %}
 ]

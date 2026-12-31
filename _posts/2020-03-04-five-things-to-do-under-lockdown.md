@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Five Things to do Under Lockdown
+series: Life Under Lockdown
+part: 5
 subtitle: Shanghai Lockdown 5, keeping occupied.
 date: 2020-03-04 12:00
 category:

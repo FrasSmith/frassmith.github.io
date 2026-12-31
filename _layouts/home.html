@@ -1,41 +1,51 @@
 ---
 layout: default
 ---
+{%- assign photo = site.data.years | where: "year", page.photo_year | first -%}
+<figure class="wall">
+  <a href="/photos/{{ photo.year }}/"><img src="/photos/{{ photo.year }}/images/large/{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}"></a>
+  <figcaption aria-live="polite">
+    <b>{{ photo.title | escape }}</b>
+    <span>{{ photo.details | escape }}</span>
+    <a href="/photos/{{ photo.year }}/">More from {{ photo.year }}</a>
+    <button type="button" hidden>Show me another</button>
+  </figcaption>
+</figure>
 
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
+<section class="words">
+  <div class="words-intro">{{ content }}</div>
+  <ul>
+    {%- for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.headline | default: post.title | escape }}</a><span>{{ post.description | default: post.summary | escape }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
 
-  {{ content }}
+<script>
+(function () {
+  var photos = {{ site.data.years | jsonify }};
+  var wall = document.querySelector('.wall'), button = wall.querySelector('button');
+  var links = wall.querySelectorAll('a'), at = {{ photo.year }};
 
-  {% if site.posts.size > 0 %}
-    <h2 class="post-list-heading">{{ page.list_title | default: "" }}</h2>
-    <ul class="post-list">
-      {%- for post in site.posts -%}
-        <li>
-          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-          <span class="post-meta">{{ post.date | date: date_format }}</span>
-          <h3>
-            <a class="post-link" href="{{ post.url | relative_url }}">
-              {{ post.title | escape }}
-            </a>
-          </h3>
-          {%- if site.show_excerpts -%}
-            {{ post.excerpt }}
-          {%- endif -%}
-          {%- unless post.image == nil or post.excerpt contains '<img' -%}
-            <div class="post-image">
-              <a href="{{ post.url | relative_url }}">
-                <img src="{{ post.image | absolute_url}}" alt="{{ post.title }}">
-              </a>
-            </div>
-          {%- endunless -%}
-        </li>
-        {%- endfor -%}
-    </ul>
-
-    <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
-  {%- endif -%}
-
-</div>
+  button.hidden = false;
+  button.addEventListener('click', function () {
+    var others = photos.filter(function (p) { return p.year !== at; });
+    var p = others[Math.floor(Math.random() * others.length)];
+    var next = new Image();
+    at = p.year;
+    // Swap the picture and its caption together, once the picture has arrived
+    next.onload = function () {
+      if (at !== p.year) return;
+      next.width = p.width;
+      next.height = p.height;
+      next.alt = p.alt;
+      links[0].replaceChildren(next);
+      wall.querySelector('b').textContent = p.title;
+      wall.querySelector('span').textContent = p.details;
+      links[1].textContent = 'More from ' + p.year;
+      links[0].href = links[1].href = '/photos/' + p.year + '/';
+    };
+    next.src = '/photos/' + p.year + '/images/large/' + p.file;
+  });
+})();
+</script>

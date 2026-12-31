@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Camera Life 2
+series: Camera Life
+part: 2
+headline: "FED 4, Russian Rangefinder, 1978"
 subtitle: Part 2 - FED 4, Russian Rangefinder, 1978
 date: 2020-01-31 11:00
 category:
