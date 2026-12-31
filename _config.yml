@@ -45,7 +45,7 @@ rss: rss
 # Mastodon instances
 mastodon:
  - username: frassmith
-   instance: floss.social
+   instance: fosstodon.org
 
 # Visitor stats: the code in https://<code>.goatcounter.com
 goatcounter: glenelg
