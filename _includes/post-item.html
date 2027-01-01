@@ -1,0 +1,2 @@
+{%- assign post = include.post %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.headline | default: post.title | escape }}</a><span><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y" }}</time> {{ post.description | default: post.summary | escape }}</span></li>

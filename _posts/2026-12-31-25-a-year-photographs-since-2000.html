@@ -12,8 +12,10 @@ description: 'Twenty-five photographs by Fraser Smith from every year since 2000
 ---
 <p><em>Twenty-five photographs from every year since 2000, curated and annotated by Claude. An ongoing project: pick a year to see its photos.</em></p>
 <!--more-->
+<p>For a shorter look, try <a href="{% post_url 2026-12-30-fifty-photographs %}">Fifty photographs</a>. There are free <a href="/wallpapers/">wallpapers</a> too.</p>
 <div class="years">
 {%- for photo in site.data.years %}
-  <a href="/photos/{{ photo.year }}/" style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 3 }}"><img src="/photos/{{ photo.year }}/images/small/{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}"{% if forloop.index > 6 %} loading="lazy"{% endif %}><span><b>{{ photo.year }}</b> {{ photo.title | escape }}</span></a>
+  {%- assign lazy = false %}{% if forloop.index > 6 %}{% assign lazy = true %}{% endif %}
+  {%- include year-link.html photo=photo lazy=lazy %}
 {%- endfor %}
 </div>

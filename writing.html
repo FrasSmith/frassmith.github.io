@@ -1,0 +1,24 @@
+---
+layout: page
+permalink: /writing/
+title: Writing
+description: 'Every written post on glenelg.io: cameras, life under lockdown in Shanghai, and everything else.'
+---
+{%- assign writing = site.posts | where_exp: "post", "post.wide != true" %}
+{%- assign names = "Camera Life,Life Under Lockdown" | split: "," %}
+<p><a href="{{ '/search' | relative_url }}">Search the posts</a> or <a href="{{ '/tags/' | relative_url }}">browse by tag</a>.</p>
+{%- for name in names %}
+<section class="words">
+  <h2>{{ name }}</h2>
+  <ul>
+    {%- assign posts = writing | where: "series", name | sort: "part" %}
+    {%- for post in posts %}{% include post-item.html post=post %}{% endfor %}
+  </ul>
+</section>
+{%- endfor %}
+<section class="words">
+  <h2>Everything else</h2>
+  <ul>
+    {%- for post in writing %}{% unless names contains post.series %}{% include post-item.html post=post %}{% endunless %}{% endfor %}
+  </ul>
+</section>

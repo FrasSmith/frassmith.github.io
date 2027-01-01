@@ -1,38 +1,27 @@
-<!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/ico" href="{{ site.favicon_location | prepend: '/' | relative_url }}">
-{% seo %}
-{%- include fonts.html %}
-<link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}">
-<style>
-:root{--bg:#2d2d2d;--ink:#e2e2e2;--dim:#bdbdbd;--line:#4a4a4a;--red:#fff}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;overflow-x:clip}
-.photos,.top,.notes{padding-inline:var(--edge)}
-.top{padding-block:clamp(24px,4vw,52px) clamp(18px,2vw,28px);display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between}
-h1{font-size:clamp(36px,5vw,60px);line-height:1;letter-spacing:-.03em;margin:0}.top p{margin:0;max-width:52ch;color:var(--dim)}
-nav.sections{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:24px;overflow-x:auto;padding-inline:var(--edge)}
-nav.sections a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;line-height:48px}nav.sections a:hover{color:var(--red)}
-figure{margin:0}figure a{display:block;cursor:zoom-in}img{display:block;width:100%;height:auto}
-a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-figcaption{padding-top:12px;max-width:62ch}h3{font-size:18px;line-height:1.25;margin:0 0 4px}figcaption p{margin:0 0 6px}small{font-size:13.5px;color:var(--dim)}
-.hero{margin-bottom:clamp(40px,6vw,80px)}.hero{display:grid;grid-template-columns:minmax(0,calc(82vh*var(--r))) minmax(240px,1fr);gap:clamp(16px,2vw,28px);align-items:end}
-section{padding-top:clamp(36px,5vw,72px)}section header{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-bottom:24px}
-h2{font-size:clamp(28px,3.4vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0}section header p{margin:0;color:var(--dim)}
-.row{display:flex;gap:clamp(16px,2vw,28px);margin-bottom:clamp(36px,4vw,60px)}.row figure{flex:var(--r) 1 0}.row figure:only-child{max-width:min(100%,calc(82vh*var(--r)))}
-.notes{border-top:1px solid var(--line);padding-block:28px 48px;color:var(--dim);font-size:14.5px}.notes p{max-width:75ch;margin:0}
-dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0c0c0c;color:#f1f1f1}
-dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}dialog::backdrop{background:#0c0c0c}
-dialog img{width:100%;height:100%;object-fit:contain;padding:16px}
-.bar{display:flex;gap:16px;align-items:center;padding:10px var(--edge) 18px}.bar div{flex:1}.bar h3,.bar p{margin:0}.bar p{font-size:15px;color:#c4c4c4;max-width:80ch}.bar small{color:#a0a0a0}
-button{font:inherit;color:inherit;background:#262626;border:0;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}button:hover{background:#3a3a3a}
-@media(max-width:900px){.hero{display:block}}@media(max-width:720px){.row{flex-direction:column;gap:36px}.row figure{flex:none;width:100%}.bar{flex-wrap:wrap}.bar div{flex:1 0 100%}.bar button{flex:1}}
-@media(prefers-reduced-motion){html{scroll-behavior:auto}}
-.hero h2{font-size:18px;line-height:1.25;letter-spacing:0;margin:0 0 4px}
-</style></head><body>
-{% include header.html %}
-{{ content }}
-<dialog id="view" aria-label="Photo viewer"><img id="big" alt=""><div class="bar"><div aria-live="polite"><h3 id="vt"></h3><p id="vp"></p><small id="vs"></small></div><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div></dialog>
+---
+layout: default
+---
+{%- for year in site.data.years %}
+{%- capture url %}/photos/{{ year.year }}/{% endcapture %}
+{%- if url == page.url %}{% assign at = forloop.index0 %}{% endif %}
+{%- endfor %}
+<div class="photo-year">
+{%- comment %} The year pages carry their own <main>, which the default layout already supplies. Only the opening picture uses images/large, so the rest can load lazily. {% endcomment %}
+{{ content | remove: '<main id="content">' | remove: '</main>' | replace: '<img src="images/small/', '<img loading="lazy" src="images/small/' }}
+{%- if at %}
+<nav class="year-nav" aria-labelledby="other-years">
+  <h2 id="other-years">Other years</h2>
+  <div class="years">
+    {%- assign i = at | minus: 1 %}{% assign other = site.data.years[i] %}
+    {%- if at > 0 %}{% include year-link.html photo=other lazy=true %}{% endif %}
+    {%- assign i = at | plus: 1 %}{% assign other = site.data.years[i] %}
+    {%- if other %}{% include year-link.html photo=other lazy=true %}{% endif %}
+  </div>
+  <p><a href="{% post_url 2026-12-31-25-a-year-photographs-since-2000 %}">See every year</a></p>
+</nav>
+{%- endif %}
+</div>
+<dialog class="viewer" id="view" aria-label="Photo viewer"><img id="big" alt=""><div class="viewer-bar"><div aria-live="polite"><h3 id="vt"></h3><p id="vp"></p><small id="vs"></small></div><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div></dialog>
 <script>{
 const $=i=>document.getElementById(i),v=$('view'),L=[...document.querySelectorAll('figure a')];let at=0;
 const show=i=>{at=(i+L.length)%L.length;const a=L[at],f=a.parentNode;$('big').src=a.href;$('big').alt=a.firstChild.alt;$('vt').textContent=f.querySelector('h2,h3').textContent;$('vp').textContent=f.querySelector('p').textContent;$('vs').textContent=f.querySelector('small').textContent;if(!v.open)v.showModal()};
@@ -41,5 +30,3 @@ $('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('close').onc
 v.onkeydown=e=>{if(e.key=='ArrowLeft')show(at-1);if(e.key=='ArrowRight')show(at+1)};
 v.onclose=()=>{L[at].focus({preventScroll:true});L[at].scrollIntoView({block:'center'})};
 }</script>
-{%- include goatcounter.html -%}
-</body></html>

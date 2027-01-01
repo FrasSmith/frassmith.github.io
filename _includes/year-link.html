@@ -1,0 +1,2 @@
+{%- assign photo = include.photo %}
+  <a href="/photos/{{ photo.year }}/" style="--r:{{ photo.width | times: 1.0 | divided_by: photo.height | round: 3 }}"><img src="/photos/{{ photo.year }}/images/small/{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}"{% if include.lazy %} loading="lazy"{% endif %}><span><b>{{ photo.year }}</b> {{ photo.title | escape }}</span></a>

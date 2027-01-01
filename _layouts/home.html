@@ -14,10 +14,22 @@ layout: default
 
 <section class="words">
   <div class="words-intro">{{ content }}</div>
+  <div class="years collections">
+    {%- assign first_year = site.data.years | first %}{% assign walk = site.data.portfolio.hero %}{% assign paper = site.data.wallpapers | first %}
+    <a href="{% post_url 2026-12-31-25-a-year-photographs-since-2000 %}" style="--r:1.5"><img src="/photos/{{ first_year.year }}/images/small/{{ first_year.file }}" alt="" loading="lazy"><span><b>25 a year</b> Every year since {{ first_year.year }}</span></a>
+    <a href="{% post_url 2026-12-30-fifty-photographs %}" style="--r:1.5"><img src="/img/portfolio/small/{{ walk.file }}" alt="" loading="lazy"><span><b>Fifty photographs</b> A shorter selection</span></a>
+    <a href="/wallpapers/" style="--r:1.5"><img src="https://images.weserv.nl/?url={{ site.imagebase | append: paper.file | url_encode }}&amp;w=640&amp;output=jpg&amp;q=75" alt="" loading="lazy"><span><b>Wallpapers</b> Free to download</span></a>
+  </div>
+</section>
+
+<section class="words">
+  <div>
+    <h2>Writing</h2>
+    <p><a href="/writing/">See all the writing</a></p>
+  </div>
   <ul>
-    {%- for post in site.posts %}
-    <li><a href="{{ post.url | relative_url }}">{{ post.headline | default: post.title | escape }}</a><span>{{ post.description | default: post.summary | escape }}</span></li>
-    {%- endfor %}
+    {%- assign writing = site.posts | where_exp: "post", "post.wide != true" %}
+    {%- for post in writing limit: 6 %}{% include post-item.html post=post %}{% endfor %}
   </ul>
 </section>
 
@@ -33,9 +45,11 @@ layout: default
     var p = others[Math.floor(Math.random() * others.length)];
     var next = new Image();
     at = p.year;
+    button.textContent = 'Loading…';
     // Swap the picture and its caption together, once the picture has arrived
     next.onload = function () {
       if (at !== p.year) return;
+      button.textContent = 'Show me another';
       next.width = p.width;
       next.height = p.height;
       next.alt = p.alt;
@@ -44,6 +58,9 @@ layout: default
       wall.querySelector('span').textContent = p.details;
       links[1].textContent = 'More from ' + p.year;
       links[0].href = links[1].href = '/photos/' + p.year + '/';
+    };
+    next.onerror = function () {
+      if (at === p.year) button.textContent = 'That one didn’t load. Try another';
     };
     next.src = '/photos/' + p.year + '/images/large/' + p.file;
   });

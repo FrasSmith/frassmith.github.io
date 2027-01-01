@@ -17,13 +17,19 @@ layout: default
       {{ content }}
     </div>
 
+    {%- assign next = nil %}
     {%- if page.series %}
     {%- assign next_part = page.part | plus: 1 %}
     {%- assign next = site.posts | where: "series", page.series | where: "part", next_part | first %}
+    {%- endif %}
+    <nav class="post-next" aria-label="More posts">
     {%- if next %}
-    <p class="post-next">Next in {{ page.series }}: <a href="{{ next.url | relative_url }}">{{ next.headline | default: next.title | escape }}</a></p>
+      <p>Next in {{ page.series }}: <a href="{{ next.url | relative_url }}">{{ next.headline | default: next.title | escape }}</a></p>
+    {%- else %}
+      {%- if page.next %}<p>Newer: <a href="{{ page.next.url | relative_url }}">{{ page.next.headline | default: page.next.title | escape }}</a></p>{% endif %}
+      {%- if page.previous %}<p>Older: <a href="{{ page.previous.url | relative_url }}">{{ page.previous.headline | default: page.previous.title | escape }}</a></p>{% endif %}
     {%- endif %}
-    {%- endif %}
+    </nav>
   </div>
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>

@@ -3,9 +3,8 @@
 <header class="site-header">
   {% if page.layout == 'home' %}<h1 class="site-name">{{ site.title | escape }}</h1>{% else %}<a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>{% endif %}
   <nav class="site-nav" aria-label="Site">
-    <a href="{{ photos_url }}"{% if page.url == photos_url %} aria-current="page"{% endif %}>Photographs</a>
-    <a href="{{ '/wallpapers/' | relative_url }}"{% if page.url == '/wallpapers/' %} aria-current="page"{% endif %}>Wallpapers</a>
-    <a href="{{ '/tags/' | relative_url }}"{% if page.url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
+    <a href="{{ photos_url }}"{% if page.url == photos_url %} aria-current="page"{% elsif page.url contains '/photos/' or page.url contains 'fifty-photographs' or page.url == '/wallpapers/' %} aria-current="true"{% endif %}>Photographs</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% elsif page.url == '/tags/' or page.collection == 'posts' and page.wide != true %} aria-current="true"{% endif %}>Writing</a>
     <a href="{{ '/about' | relative_url }}"{% if page.url contains '/about' %} aria-current="page"{% endif %}>About</a>
     <a href="{{ '/search' | relative_url }}"{% if page.url contains '/search' %} aria-current="page"{% endif %}>Search</a>
   </nav>

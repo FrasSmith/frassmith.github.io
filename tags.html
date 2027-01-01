@@ -3,18 +3,20 @@ layout: page
 permalink: /tags/
 title: Tags
 snippet: Tags, tags and more tags. If I have tagged it, then the tags will be here. Not sure how useful, but tags they are.
-description: 'Every post on glenelg.io, grouped by tag.'
+description: 'Tags shared by two or more posts on glenelg.io.'
 ---
 
 <dl class="tags">
   {%- assign tags = site.tags | sort %}
   {%- for tag in tags %}
+  {%- assign posts = tag[1] | uniq %}
+  {%- if posts.size > 1 %}
   <div>
     <dt id="{{ tag[0] }}">{{ tag[0] }}</dt>
-    {%- assign posts = tag[1] | uniq %}
     {%- for post in posts %}
     <dd><a href="{{ post.url | relative_url }}">{{ post.headline | default: post.title | escape }}</a></dd>
     {%- endfor %}
   </div>
+  {%- endif %}
   {%- endfor %}
 </dl>
